@@ -864,7 +864,20 @@
    "done": {}
   }
  ],
- "todo": [],
+ "todo": [
+  {
+   "id": "6-1",
+   "date": "2026-12-29",
+   "book": "New Bricks Reading 150 Level 3",
+   "unit": 7,
+   "what": "17~18쪽 풀기",
+   "pages": [
+    "17",
+    "18"
+   ],
+   "other": ""
+  }
+ ],
  "left": [],
  "log": [
   {
