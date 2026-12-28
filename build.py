@@ -10,6 +10,7 @@ LOG = ("date", "book", "unit", "checked", "right", "note", "wrong", "unclear", "
 def save(data, here=HERE):
     """공개해도 되는 항목만 골라 저장하고 페이지를 만든다."""
     data = {"updated": data["updated"], "goal": data["goal"], "books": [{k: b[k] for k in KEEP if k in b} for b in data["books"]],
+            "todo": [{k: x[k] for k in ("id", "date", "book", "unit", "what") if k in x} for x in data.get("todo", [])],
             "log": [{k: x[k] for k in LOG if k in x} for x in data.get("log", [])[-60:]]}
     (here / "progress.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     safe = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
