@@ -7,6 +7,14 @@
 ## 지금 숙제
 
 - 리딩: New Bricks Reading 150 Level 3 Unit 7 Sherry and the Strawberry Festival
+- 리딩: New Bricks Reading 150 Level 3 Unit 8 Famous Food Festivals
+- 리스닝: Bricks Listening Beginner 150 Level 1 Unit 1 Feelings
+
+## 선생님이 내준 할 일
+
+- 2026-12-29 New Bricks Reading 150 Level 3 Unit 8: 워크북 18~19쪽, 목요일까지
+- 2026-12-29 Bricks Listening Beginner 150 Level 1 Unit 1: 듣고 받아쓰기, 목요일까지
+- 2026-12-29 영어 일기 3줄 쓰기, 목요일까지
 
 ## 이번 주에 한 유닛
 
@@ -47,7 +55,7 @@
 - 리스닝: Bricks Easy Listening 100 Level 1, 다 했음
 - 리스닝: Bricks Easy Listening 100 Level 2, 다 했음
 - 리스닝: Bricks Easy Listening 100 Level 3, 다 했음
-- 리스닝: Bricks Listening Beginner 150 Level 1, 아직
+- 리스닝: Bricks Listening Beginner 150 Level 1, 공부 중
 - 리스닝: Bricks Listening Beginner 150 Level 2, 아직
 - 리스닝: Bricks Listening Beginner 150 Level 3, 아직
 - 리스닝: Bricks Listening High Beginner 200 Level 1, 아직

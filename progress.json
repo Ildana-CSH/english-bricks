@@ -321,7 +321,8 @@
     "6": ""
    },
    "hw": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -563,7 +564,7 @@
    "subject": "리스닝",
    "label": "150",
    "level": 1,
-   "status": "next",
+   "status": "now",
    "titles": [
     "Feelings",
     "People in Town",
@@ -578,7 +579,10 @@
     "Having Fun!",
     "Songs from Musicals"
    ],
-   "done": {}
+   "done": {},
+   "hw": [
+    1
+   ]
   },
   {
    "book": "Bricks Listening Beginner 150 Level 2",
@@ -865,6 +869,28 @@
    "done": {}
   }
  ],
- "todo": [],
+ "todo": [
+  {
+   "id": "4-1",
+   "date": "2026-12-29",
+   "book": "New Bricks Reading 150 Level 3",
+   "unit": 8,
+   "what": "워크북 18~19쪽, 목요일까지"
+  },
+  {
+   "id": "4-2",
+   "date": "2026-12-29",
+   "book": "Bricks Listening Beginner 150 Level 1",
+   "unit": 1,
+   "what": "듣고 받아쓰기, 목요일까지"
+  },
+  {
+   "id": "4-3",
+   "date": "2026-12-29",
+   "book": "",
+   "unit": 0,
+   "what": "영어 일기 3줄 쓰기, 목요일까지"
+  }
+ ],
  "log": []
 }
