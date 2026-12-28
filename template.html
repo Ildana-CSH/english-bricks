@@ -2,8 +2,8 @@
 <title>영어 벽돌집</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
 <style>
-:root{--sky:#a8dcf8;--card:#fff;--ink:#1b2c3d;--soft:#3d566b;--line:#7fa9c2;--ground:#6fae55;--empty:#e3f4fd}
-@media(prefers-color-scheme:dark){:root{--sky:#12213c;--card:#1e3152;--ink:#eef4fb;--soft:#b3c4d8;--line:#566f92;--ground:#3f7a42;--empty:#182a49}}
+:root{--fix:#b3301a;--sky:#a8dcf8;--card:#fff;--ink:#1b2c3d;--soft:#3d566b;--line:#7fa9c2;--ground:#6fae55;--empty:#e3f4fd}
+@media(prefers-color-scheme:dark){:root{--fix:#ff9b85;--sky:#12213c;--card:#1e3152;--ink:#eef4fb;--soft:#b3c4d8;--line:#566f92;--ground:#3f7a42;--empty:#182a49}}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.5 -apple-system,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 main{max-width:1080px;margin:auto;padding:26px 16px 120px}
@@ -50,6 +50,8 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 .lab{display:flex;justify-content:space-between;color:var(--soft);font-size:14px;padding:3px 2px 0}.lab b{font:400 16px Jua,sans-serif;color:var(--ink)}
 .lot .house{position:relative}.q::before{content:"?";position:absolute;right:0;top:0;width:18px;height:18px;border-radius:9px;background:var(--ink);color:var(--sky);font-size:12px;line-height:18px;z-index:1}
 @media(max-width:760px){.lots{grid-template-columns:1fr}.lot{gap:0 18px;padding-top:16px;min-height:0}}
+.list{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}.list>li{background:var(--card);border-radius:14px;padding:14px 16px}.score{font-size:22px;margin:6px 0 2px}.bad{list-style:none;padding:0;margin:8px 0 0}.bad li{border-top:1px solid var(--line);padding:8px 0}.bad s{color:var(--soft)}.bad strong{color:var(--fix)}.bad small,.list small{display:block;color:var(--soft);font-size:15px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:3px}
+.words{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.words span{background:var(--card);border-radius:9px;padding:6px 12px}.words b{margin-right:7px}
 /* 책 창 */
 dialog{border:0;border-radius:18px;background:var(--card);color:var(--ink);width:min(560px,calc(100vw - 20px));max-height:88dvh;padding:18px;overflow:auto}dialog::backdrop{background:#0a1722a8}
 .dh{display:grid;grid-template-columns:96px 1fr auto;gap:14px;align-items:center}.dh h3{font-size:21px}.close{width:44px;height:44px;font-size:24px}
@@ -59,8 +61,10 @@ dialog{border:0;border-radius:18px;background:var(--card);color:var(--ink);width
 .bar{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;justify-content:center;align-items:center;z-index:2}.bar span{flex:0 1 auto;font-size:15px}.bar .btn{white-space:nowrap}
 </style></head><body><main>
 <h1>영어 벽돌집</h1>
-<section class="today"><h2 id="th">오늘 숙제</h2><a class="cam" id="cam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg>숙제 사진 올리기</a><p class="photo">GitHub에 사진을 넣고 초록 버튼을 누르면 채점돼요. 사진과 결과는 로그인한 사람만 봐요. <a id="res">채점 결과 보기</a></p><div class="jobs" id="jobs"></div><div class="picks" id="picks"></div></section>
+<section class="today"><h2 id="th">오늘 숙제</h2><a class="cam" id="cam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg>숙제 사진 올리기</a><p class="photo">GitHub에 사진을 넣고 초록 버튼을 누르면 채점돼요. 사진은 로그인한 사람만 봐요. <a id="res">올린 사진 보기</a></p><div class="jobs" id="jobs"></div><div class="picks" id="picks"></div></section>
 <section class="week"><div class="head"><h2>이번 주</h2><span id="wk"></span></div><div class="days" id="days"></div></section>
+<section class="week" id="ls" hidden><h2>채점 결과</h2><ul class="list" id="log"></ul></section>
+<section class="week" id="ws" hidden><h2>다시 볼 단어</h2><div class="words" id="words"></div></section>
 <section class="town"><div class="head"><h2>우리 동네</h2><span id="cnt"></span></div><p class="photo" style="margin-top:4px">책 한 권이 집 한 채, 유닛 하나가 벽돌 한 장이에요. 다 쌓으면 동물이 이사 와요.</p><p class="key"><span><i class="d"></i>했음</span><span><i class="h"></i>숙제 중</span><span><i class="o"></i>아직</span></p>
 <div class="sure" id="sure"><span>물음표 집은 짐작으로 표시했어요. 맞나요?</span><button class="btn" id="yes">모두 맞아요</button></div><div id="town"></div></section></main>
 <div id="party" popover="manual" role="status"></div>
@@ -103,6 +107,9 @@ function draw(){clean();const V=D.books.map(view),subs=Object.keys(C),now=V.filt
  $("wk").textContent=(sum>=D.goal?`${sum}유닛, 목표 달성!`:`${sum} / ${D.goal}유닛`)+(run>1?`, ${run}일 연속`:"");
  $("cnt").textContent=`집 ${V.filter(v=>v.status==="done").length}채, 벽돌 ${V.reduce((a,v)=>a+v.n,0)}장`;$("sure").hidden=!V.some(v=>v.check);
  $("town").replaceChildren(...subs.map(s=>{const vs=V.filter(v=>v.subject===s),lots=el("div","lots");for(const l of new Set(vs.map(v=>v.label))){const g=vs.filter(v=>v.label===l);lots.append(el("div","",el("div","lot",...g.map(v=>house(v))),el("div","lab",el("b","",l),`${g.filter(v=>v.status==="done").length} / ${g.length}채`)))}const e=el("div","street",el("h3","",s),lots);e.id="s"+C[s];return e}));
+ const L=(D.log||[]).slice(-30).reverse(),ws=new Map(L.flatMap(x=>x.words||[]).map(w=>[w.w,w.m]));$("ws").hidden=!ws.size;$("words").replaceChildren(...[...ws].slice(0,24).map(([w,x])=>el("span","",el("b","",w),x)));
+ const card=x=>{const b=base.get(x.book),bad=x.wrong||[],more=[["안 푼 문제",x.blank],["글씨를 읽기 어려운 문제",x.unclear]].filter(m=>m[1]?.length);return el("li",b?C[b.subject]:"r",el("span","tag",b?b.subject:"기타"),` ${short(x.date)}, ${x.book} 유닛 ${x.unit}`,el("div","score jua",`${x.checked}문제 중 ${x.right}개 맞았어요`),x.note?el("div","",x.note):null,bad.length?el("ul","bad",...bad.map(w=>el("li","",el("b","",w.q)," ",el("s","",w.a)," → ",el("strong","",w.c),w.why?el("small","",w.why):null))):null,...more.map(m=>el("small","",`${m[0]}: ${m[1].join(", ")}`)))};
+ const old=L.length>2?el("li","",el("details","",el("summary","",`지난 결과 ${L.length-2}개 보기`),el("ul","list",...L.slice(2).map(card)))):null;$("ls").hidden=!L.length;$("log").replaceChildren(...L.slice(0,2).map(card),...(old?[old]:[]));
  const n=lines().length;$("bar").hidden=!n;$("msg").textContent="아직 이 기기에만 있어요";$("save").href=BOX+"/new?title="+encodeURIComponent("진도 고치기")+"&body="+encodeURIComponent("초록 버튼을 누르면 저장돼요.\n\n"+lines().join("\n"));if(open)sheet();fresh=""}
 function show(k){open=k;sheet();$("dlg").showModal()}
 function sheet(){const v=view(base.get(open)),g=$("dlg"),y=g.scrollTop;g.className=C[v.subject];const t=el("h3","",v.book);t.id="dt";const x=el("button","close","×");x.setAttribute("aria-label","닫기");x.onclick=()=>g.close();
