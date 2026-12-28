@@ -1,6 +1,6 @@
 # 영어 진도
 
-마지막 수정: 2026-12-28
+마지막 수정: 2026-12-29
 
 ## 지금 공부 중
 
@@ -15,21 +15,24 @@
 - Bricks Reading 100 Level 1: 공부했음 (확인 필요)
 - Bricks Reading 100 Level 2: 공부했음 (확인 필요)
 - Bricks Reading 100 Level 3: 공부했음 (확인 필요)
+- New Bricks Reading 150 Level 1: 공부했음 (확인 필요)
+- New Bricks Reading 150 Level 2: 공부했음 (확인 필요)
+- New Bricks Reading 150 Level 3: 공부 중 (확인 필요)
+- New Bricks Reading 200 Level 1: 아직
+- New Bricks Reading 200 Level 2: 아직
+- New Bricks Reading 200 Level 3: 아직
+
+## 리딩 논픽션
+
 - Bricks Reading 100 Nonfiction Level 1: 공부했음 (확인 필요)
 - Bricks Reading 100 Nonfiction Level 2: 공부했음 (확인 필요)
 - Bricks Reading 100 Nonfiction Level 3: 공부했음 (확인 필요)
 - Bricks Reading 120 Nonfiction Level 1: 공부했음 (확인 필요)
 - Bricks Reading 120 Nonfiction Level 2: 공부했음 (확인 필요)
 - Bricks Reading 120 Nonfiction Level 3: 공부했음 (확인 필요)
-- New Bricks Reading 150 Level 1: 공부했음 (확인 필요)
-- New Bricks Reading 150 Level 2: 공부했음 (확인 필요)
-- New Bricks Reading 150 Level 3: 공부 중 (확인 필요)
 - Bricks Reading 170 Nonfiction Level 1: 아직
 - Bricks Reading 170 Nonfiction Level 2: 아직
 - Bricks Reading 170 Nonfiction Level 3: 아직
-- New Bricks Reading 200 Level 1: 아직
-- New Bricks Reading 200 Level 2: 아직
-- New Bricks Reading 200 Level 3: 아직
 
 ## 리스닝
 

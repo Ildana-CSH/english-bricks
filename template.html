@@ -7,15 +7,15 @@
 *{box-sizing:border-box}body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.55 -apple-system,"Apple SD Gothic Neo",sans-serif;word-break:keep-all}
 main{max-width:1080px;margin:auto;padding:28px 18px 110px}h1,h2,h3,.n{font-family:Jua,sans-serif;font-weight:400;margin:0;line-height:1.25}
 h1{font-size:clamp(32px,8vw,48px)}h2{font-size:24px}.sub{color:var(--soft);margin:6px 0 24px}
-.리딩{--c:#d4452a;--on:#fff}.리스닝{--c:#2470b3;--on:#fff}.라이팅{--c:#f0b429;--on:#1b2c3d}
+.리딩{--c:#d4452a;--on:#fff}.논픽션{--c:#7a4fb5;--on:#fff}.리스닝{--c:#2470b3;--on:#fff}.라이팅{--c:#f0b429;--on:#1b2c3d}
 .now{background:var(--card);border-radius:16px;padding:20px;margin-bottom:14px}.now h3{font-size:22px;margin:2px 0 4px}
 .tag{display:inline-block;background:var(--c);color:var(--on);border-radius:6px;padding:1px 9px;font-size:14px}
 .units{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:5px;margin-top:14px}
 .units span{height:34px;border-radius:5px;display:grid;place-items:center;border:2px dashed var(--line);color:var(--soft);font-variant-numeric:tabular-nums}
 .units .d{background:var(--c);color:var(--on);border:0}.units .c{border:3px solid var(--c);color:var(--ink);font-weight:700}
-.walls{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:end;margin-top:34px}@media(max-width:820px){.walls{grid-template-columns:1fr}}
+.walls{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:end;margin-top:34px}@media(max-width:960px){.walls{grid-template-columns:1fr 1fr}}@media(max-width:600px){.walls{grid-template-columns:1fr}}
 .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}.head span{color:var(--soft);font-size:15px}
-.wall{border-bottom:10px solid var(--ground);padding-bottom:2px}.row{display:grid;grid-template-columns:76px 1fr;align-items:center;margin-top:5px}
+.wall{border-bottom:10px solid var(--ground);padding-bottom:2px}.row{display:grid;grid-template-columns:48px 1fr;align-items:center;margin-top:5px}
 .row>b{font:400 15px/1.15 Jua,sans-serif;color:var(--soft)}.br{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.row:nth-child(even) .br{transform:translateX(-9px)}.row:nth-child(odd) .br{transform:translateX(-1px)}
 button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .b{height:46px;border-radius:5px;border:2px dashed var(--line);background:none;color:var(--soft);font:400 18px Jua,sans-serif;position:relative;padding:0}
@@ -40,7 +40,7 @@ function draw(){
  $("qk").hidden=!D.books.some(b=>b.check);
  $("now").replaceChildren(...D.books.filter(b=>b.status==="now").map(b=>{const c=el("article","now "+b.subject),d=b.done_units||[],t=b.titles||[];c.append(el("span","tag",b.subject+" 공부 중"),el("h3","",b.book));
   if(t.length){const x=t.findIndex((_,i)=>!d.includes(i+1));c.append(el("div","",x<0?"모든 유닛을 끝냈어요":`이번 유닛은 ${x+1}. ${t[x]}`));const u=el("div","units");t.forEach((s,i)=>{const e=el("span",d.includes(i+1)?"d":i===x?"c":"",i+1);e.title=s;u.append(e)});c.append(u)}return c}));
- $("walls").replaceChildren(...["리딩","리스닝","라이팅"].map(s=>{const sec=el("div",s),bs=D.books.filter(b=>b.subject===s),h=el("div","head");h.append(el("h2","",s),el("span","",`${bs.filter(b=>b.status==="done").length}권 / ${bs.length}권`));
+ $("walls").replaceChildren(...["리딩","리딩 논픽션","리스닝","라이팅"].map(s=>{const sec=el("div",s),bs=D.books.filter(b=>b.subject===s),h=el("div","head");h.append(el("h2","",s),el("span","",`${bs.filter(b=>b.status==="done").length}권 / ${bs.length}권`));
   const w=el("div","wall");[...new Set(bs.map(b=>b.label))].reverse().forEach(l=>{const r=el("div","row"),g=el("div","br");r.append(el("b","",l),g);bs.filter(b=>b.label===l).forEach(b=>{
    const e=el("button","b "+(b.status==="now"?"now-b":b.status)+(b.check?" q":""),b.level);e.style.setProperty("--p",(b.titles?Math.round((b.done_units||[]).length/b.titles.length*100):0)+"%");e.setAttribute("aria-label",`${b.book}, ${W[b.status]}`);e.dataset.k=b.book;
    e.onclick=()=>{if(editing){b.status={next:"now",now:"done",done:"next"}[b.status];delete b.check}info[s]=`${b.book}: ${W[b.status]}`;draw();document.querySelector(`[data-k="${b.book}"]`).focus()};g.append(e)});w.append(r)});

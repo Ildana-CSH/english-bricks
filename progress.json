@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "books": [
   {
    "book": "Bricks Reading 100 Level 1",
@@ -27,32 +27,32 @@
   },
   {
    "book": "Bricks Reading 100 Nonfiction Level 1",
-   "subject": "리딩",
-   "label": "100 논픽션",
+   "subject": "리딩 논픽션",
+   "label": "100",
    "level": 1,
    "status": "done",
    "check": true
   },
   {
    "book": "Bricks Reading 100 Nonfiction Level 2",
-   "subject": "리딩",
-   "label": "100 논픽션",
+   "subject": "리딩 논픽션",
+   "label": "100",
    "level": 2,
    "status": "done",
    "check": true
   },
   {
    "book": "Bricks Reading 100 Nonfiction Level 3",
-   "subject": "리딩",
-   "label": "100 논픽션",
+   "subject": "리딩 논픽션",
+   "label": "100",
    "level": 3,
    "status": "done",
    "check": true
   },
   {
    "book": "Bricks Reading 120 Nonfiction Level 1",
-   "subject": "리딩",
-   "label": "120 논픽션",
+   "subject": "리딩 논픽션",
+   "label": "120",
    "level": 1,
    "status": "done",
    "check": true,
@@ -77,8 +77,8 @@
   },
   {
    "book": "Bricks Reading 120 Nonfiction Level 2",
-   "subject": "리딩",
-   "label": "120 논픽션",
+   "subject": "리딩 논픽션",
+   "label": "120",
    "level": 2,
    "status": "done",
    "check": true,
@@ -103,8 +103,8 @@
   },
   {
    "book": "Bricks Reading 120 Nonfiction Level 3",
-   "subject": "리딩",
-   "label": "120 논픽션",
+   "subject": "리딩 논픽션",
+   "label": "120",
    "level": 3,
    "status": "done",
    "check": true,
@@ -179,8 +179,8 @@
   },
   {
    "book": "Bricks Reading 170 Nonfiction Level 1",
-   "subject": "리딩",
-   "label": "170 논픽션",
+   "subject": "리딩 논픽션",
+   "label": "170",
    "level": 1,
    "status": "next",
    "titles": [
@@ -204,8 +204,8 @@
   },
   {
    "book": "Bricks Reading 170 Nonfiction Level 2",
-   "subject": "리딩",
-   "label": "170 논픽션",
+   "subject": "리딩 논픽션",
+   "label": "170",
    "level": 2,
    "status": "next",
    "titles": [
@@ -229,8 +229,8 @@
   },
   {
    "book": "Bricks Reading 170 Nonfiction Level 3",
-   "subject": "리딩",
-   "label": "170 논픽션",
+   "subject": "리딩 논픽션",
+   "label": "170",
    "level": 3,
    "status": "next",
    "titles": [

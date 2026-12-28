@@ -12,6 +12,6 @@ for b in (b for b in data["books"] if b["status"] == "now"):
     nxt = next((i for i in range(1, len(t) + 1) if i not in d), None)
     out.append(f"- {b['subject']}: {b['book']}" + (f", 끝낸 유닛 {', '.join(map(str, d))}" if d else "") + (f", 다음은 Unit {nxt} {t[nxt-1]}" if nxt else ""))
 out += ["", "## 최근 숙제", ""] + ([f"- {x['date']} {x['book']} Unit {x['unit']}: {x['note']}" for x in data["log"][-20:][::-1]] or ["- 아직 없음"])
-for s in ("리딩", "리스닝", "라이팅"):
+for s in ("리딩", "리딩 논픽션", "리스닝", "라이팅"):
     out += ["", f"## {s}", ""] + [f"- {b['book']}: {WORD[b['status']]}" + (" (확인 필요)" if b.get("check") else "") for b in data["books"] if b["subject"] == s]
 (here / "README.md").write_text("\n".join(out) + "\n")
