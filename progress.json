@@ -1,0 +1,476 @@
+{
+ "updated": "2026-12-28",
+ "books": [
+  {
+   "book": "Bricks Reading 100 Level 1",
+   "subject": "리딩",
+   "label": "100",
+   "level": 1,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Reading 100 Level 2",
+   "subject": "리딩",
+   "label": "100",
+   "level": 2,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Reading 100 Level 3",
+   "subject": "리딩",
+   "label": "100",
+   "level": 3,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Reading 100 Nonfiction Level 1",
+   "subject": "리딩",
+   "label": "100 논픽션",
+   "level": 1,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Reading 100 Nonfiction Level 2",
+   "subject": "리딩",
+   "label": "100 논픽션",
+   "level": 2,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Reading 100 Nonfiction Level 3",
+   "subject": "리딩",
+   "label": "100 논픽션",
+   "level": 3,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Reading 120 Nonfiction Level 1",
+   "subject": "리딩",
+   "label": "120 논픽션",
+   "level": 1,
+   "status": "done",
+   "check": true,
+   "titles": [
+    "Big Changes",
+    "The King of Winter",
+    "In Your Neighborhood",
+    "What Do Chefs Do?",
+    "Parts of a Tree",
+    "What Comes from Trees?",
+    "Food on Your Plate",
+    "Who Eats What?",
+    "What’s in an Apple?",
+    "Let’s Make Banana Bread!",
+    "Let’s Play Lacrosse!",
+    "Ready for Snowboarding!",
+    "Brain Talk",
+    "Ways Body Parts Help with Movement",
+    "Crazy Music Makers",
+    "What Is Pungmul ?"
+   ]
+  },
+  {
+   "book": "Bricks Reading 120 Nonfiction Level 2",
+   "subject": "리딩",
+   "label": "120 논픽션",
+   "level": 2,
+   "status": "done",
+   "check": true,
+   "titles": [
+    "Hey, Joey!",
+    "Staying Cool",
+    "Measure It!",
+    "Weather Watching",
+    "Braille Helps the Blind Read",
+    "I Can’t Live Without You!",
+    "Plant Parts We Eat",
+    "Planting Terrific Tulips",
+    "A Bread World",
+    "Landmarks",
+    "Matter Matters!",
+    "The Salt Is Back!",
+    "Earth, Our Home Planet",
+    "The Sun and the Moon",
+    "How Do You Travel?",
+    "True Heroes"
+   ]
+  },
+  {
+   "book": "Bricks Reading 120 Nonfiction Level 3",
+   "subject": "리딩",
+   "label": "120 논픽션",
+   "level": 3,
+   "status": "done",
+   "check": true,
+   "titles": [
+    "A Firefly, Glows!",
+    "I Am a Snail",
+    "Types of Paintings",
+    "Worry Dolls, Take My Worries!",
+    "Measuring Hot and Cold",
+    "The Cold Tundra",
+    "Predators, Stay Away!",
+    "Safety First!",
+    "Where Does Bread Come From?",
+    "Make Your Own Cereal",
+    "Let’s Be Healthy!",
+    "A Healthy, Happy Mouth",
+    "All About Clothes",
+    "Hats Around the World",
+    "Three, Two, One… Blast Off!",
+    "Suit Up for Spacewalks!"
+   ]
+  },
+  {
+   "book": "New Bricks Reading 150 Level 1",
+   "subject": "리딩",
+   "label": "150",
+   "level": 1,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "New Bricks Reading 150 Level 2",
+   "subject": "리딩",
+   "label": "150",
+   "level": 2,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "New Bricks Reading 150 Level 3",
+   "subject": "리딩",
+   "label": "150",
+   "level": 3,
+   "status": "now",
+   "titles": [
+    "Chad and the Cat",
+    "Too Many Abandoned Pets",
+    "Dustin in the Desert",
+    "Interesting Desert Animals",
+    "The Young Glassblower",
+    "The Art of Glassblowing",
+    "Sherry and the Strawberry Festival",
+    "Famous Food Festivals",
+    "The Country Town",
+    "Fun Chocolate Art",
+    "Flying with Amelia Earhart",
+    "The Most Famous Pilots",
+    "The Chubby Chihuahua",
+    "Eat Right, Be Active",
+    "Good Fossil Hunters",
+    "Make Your Own Fossil"
+   ],
+   "done_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "check": true
+  },
+  {
+   "book": "Bricks Reading 170 Nonfiction Level 1",
+   "subject": "리딩",
+   "label": "170 논픽션",
+   "level": 1,
+   "status": "next",
+   "titles": [
+    "Four Tasty Seasons",
+    "120 Days of Pumpkins",
+    "Animals Here, There, and Everywhere!",
+    "A Pet Owner’s Manual",
+    "Look, Listen, Touch, Smell, and Taste!",
+    "Bend and Stretch!",
+    "Cities and Farms",
+    "Milk for You!",
+    "How Water Changes!",
+    "Fruit Ice Pops",
+    "Amazing Musical Instruments",
+    "Truly Listening",
+    "Hot Mexico",
+    "Is Iceland an Ice Land?",
+    "Eight Spinning Planets",
+    "What Is the International Space Station?"
+   ]
+  },
+  {
+   "book": "Bricks Reading 170 Nonfiction Level 2",
+   "subject": "리딩",
+   "label": "170 논픽션",
+   "level": 2,
+   "status": "next",
+   "titles": [
+    "How to Beat the Cold",
+    "Thirsty Desert Plants",
+    "A Crispy Mistake",
+    "It’s Jam Time!",
+    "The Prickly Hedgehog",
+    "Winter the Dolphin",
+    "Happy Earth Day",
+    "Up! Up! To the Sky",
+    "The Mother of Trees",
+    "The Environment Needs You",
+    "Where Is That House?",
+    "The Grand Insect Hotel",
+    "Aloha, Hula!",
+    "Leonardo da Vinci",
+    "The World’s Continents",
+    "Mysterious Pyramids of Giza"
+   ]
+  },
+  {
+   "book": "Bricks Reading 170 Nonfiction Level 3",
+   "subject": "리딩",
+   "label": "170 논픽션",
+   "level": 3,
+   "status": "next",
+   "titles": [
+    "What a Change!",
+    "Tiny, Big Helpers",
+    "Get Up and Move!",
+    "Nutrients Keep You Going",
+    "A Great Detective",
+    "Overcoming Disabilities: The Story of Helen Keller",
+    "After the Rain",
+    "Water, Water, Everywhere!",
+    "At the Top of the World",
+    "The Deep Blue Ocean Apartment",
+    "Giant Pandas, Are You Okay?",
+    "Hero Dogs",
+    "Jupiter the Giant",
+    "Day and Night",
+    "3-D Shapes Around You",
+    "To the Moon and Back"
+   ]
+  },
+  {
+   "book": "New Bricks Reading 200 Level 1",
+   "subject": "리딩",
+   "label": "200",
+   "level": 1,
+   "status": "next",
+   "titles": [
+    "Work of Love: Animal Keepers",
+    "Animal Shelter Fun!",
+    "Sweet Golden-Brown Breakfast!",
+    "Good Food Fixes Everything",
+    "Need Creates Change",
+    "Superboy of Class 201!",
+    "The Scoop",
+    "What’s Your Holiday Ice Cream?",
+    "What Are Those Things in the Sky?",
+    "A White, Fluffy Cloud",
+    "New Year’s around the World",
+    "The Best of Both Worlds",
+    "Rainbow Wonderlands",
+    "Jake’s Underwater Adventure",
+    "The Sound of South African Soccer",
+    "Vuvuzela Saves the Day!",
+    "Animals and Their Habitats",
+    "The Helpful Fennec Friends",
+    "Good Posture for Everyone",
+    "Good Posture Makes a Soccer Star"
+   ]
+  },
+  {
+   "book": "New Bricks Reading 200 Level 2",
+   "subject": "리딩",
+   "label": "200",
+   "level": 2,
+   "status": "next",
+   "titles": [
+    "House on Ice, Sea, and under the Ground",
+    "World Housing Day",
+    "Animals, Not Cars!",
+    "The Riders’ Meeting",
+    "Amazing Athletes: Deaf Soccer",
+    "An Interview with Deaflympic Champions",
+    "Our Class Is Green!",
+    "A Future Scare",
+    "Simple Inventions We Use Every Day",
+    "Eugene’s Invention Log: 1001A",
+    "Folktales around the World",
+    "The Fisherman and the Fish",
+    "Starry, Starry Night",
+    "Two Twinkling Bears in the Sky",
+    "Players Behind the Scene",
+    "The Runner with One Leg",
+    "Remembering Brave People",
+    "Brave and Strong like You",
+    "An Amazing Journey",
+    "A Modern Sherlock Holmes"
+   ]
+  },
+  {
+   "book": "New Bricks Reading 200 Level 3",
+   "subject": "리딩",
+   "label": "200",
+   "level": 3,
+   "status": "next",
+   "titles": [
+    "Beyond Our Imagination: A Smart Future",
+    "Future Shark Attack",
+    "Layers of the Rainforest",
+    "Rainforest Adventure",
+    "Fishing for Stars",
+    "Superstar to the Rescue",
+    "Goodbye, Animals? Let’s Hope Not!",
+    "A Warming World",
+    "Math Is the Right Path!",
+    "Math Monster!",
+    "The Never-Ending Doll inside a Doll",
+    "Which Team Made the Best Doll?",
+    "Cinderella Times Two!",
+    "Happily Ever After",
+    "Space Life!",
+    "It’s a Space Race!",
+    "Doing Math the Right Way",
+    "Ancient Math in Class",
+    "What’s All That Nonsense?",
+    "A Poem about Piggly-Wat"
+   ]
+  },
+  {
+   "book": "Bricks Easy Listening 100 Level 1",
+   "subject": "리스닝",
+   "label": "100",
+   "level": 1,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Easy Listening 100 Level 2",
+   "subject": "리스닝",
+   "label": "100",
+   "level": 2,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Easy Listening 100 Level 3",
+   "subject": "리스닝",
+   "label": "100",
+   "level": 3,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Listening Beginner 150 Level 1",
+   "subject": "리스닝",
+   "label": "150",
+   "level": 1,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Listening Beginner 150 Level 2",
+   "subject": "리스닝",
+   "label": "150",
+   "level": 2,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Listening Beginner 150 Level 3",
+   "subject": "리스닝",
+   "label": "150",
+   "level": 3,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Listening High Beginner 200 Level 1",
+   "subject": "리스닝",
+   "label": "200",
+   "level": 1,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Listening High Beginner 200 Level 2",
+   "subject": "리스닝",
+   "label": "200",
+   "level": 2,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Listening High Beginner 200 Level 3",
+   "subject": "리스닝",
+   "label": "200",
+   "level": 3,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Writing 100 Level 1",
+   "subject": "라이팅",
+   "label": "100",
+   "level": 1,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Writing 100 Level 2",
+   "subject": "라이팅",
+   "label": "100",
+   "level": 2,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Writing 100 Level 3",
+   "subject": "라이팅",
+   "label": "100",
+   "level": 3,
+   "status": "done",
+   "check": true
+  },
+  {
+   "book": "Bricks Writing 150 Level 1",
+   "subject": "라이팅",
+   "label": "150",
+   "level": 1,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Writing 150 Level 2",
+   "subject": "라이팅",
+   "label": "150",
+   "level": 2,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Writing 150 Level 3",
+   "subject": "라이팅",
+   "label": "150",
+   "level": 3,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Writing 200 Level 1",
+   "subject": "라이팅",
+   "label": "200",
+   "level": 1,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Writing 200 Level 2",
+   "subject": "라이팅",
+   "label": "200",
+   "level": 2,
+   "status": "next"
+  },
+  {
+   "book": "Bricks Writing 200 Level 3",
+   "subject": "라이팅",
+   "label": "200",
+   "level": 3,
+   "status": "next"
+  }
+ ],
+ "log": []
+}
