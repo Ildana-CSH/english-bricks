@@ -318,10 +318,11 @@
     "3": "",
     "4": "",
     "5": "",
-    "6": "",
-    "7": "2026-12-29"
+    "6": ""
    },
-   "hw": []
+   "hw": [
+    7
+   ]
   },
   {
    "book": "Bricks Reading 170 Nonfiction Level 1",
@@ -864,40 +865,5 @@
    "done": {}
   }
  ],
- "log": [
-  {
-   "date": "2026-12-29",
-   "book": "New Bricks Reading 150 Level 3",
-   "unit": 7,
-   "checked": 10,
-   "right": 8,
-   "note": "이야기를 잘 이해하고 대부분의 답을 맞혔어요!",
-   "wrong": [
-    {
-     "q": "17쪽 Choose 3번",
-     "a": "bright",
-     "c": "yummy",
-     "why": "매일 먹고 싶은 케이크는 ‘맛있는’이라는 뜻의 yummy가 어울려요."
-    },
-    {
-     "q": "17쪽 Summary 두 번째 빈칸",
-     "a": "sping",
-     "c": "spring",
-     "why": "‘봄’이라는 뜻의 spring은 p 다음에 r을 써요."
-    }
-   ],
-   "unclear": [],
-   "blank": [],
-   "words": [
-    {
-     "w": "yummy",
-     "m": "맛있는"
-    },
-    {
-     "w": "spring",
-     "m": "봄"
-    }
-   ]
-  }
- ]
+ "log": []
 }

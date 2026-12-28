@@ -6,25 +6,23 @@
 
 ## 지금 숙제
 
-- 없음
+- 리딩: New Bricks Reading 150 Level 3 Unit 7 Sherry and the Strawberry Festival
 
 ## 이번 주에 한 유닛
 
-- 2026-12-29 New Bricks Reading 150 Level 3 Unit 7
+- 없음
 
 ## 다시 볼 단어
 
-- yummy: 맛있는 (New Bricks Reading 150 Level 3 Unit 7)
-- spring: 봄 (New Bricks Reading 150 Level 3 Unit 7)
+- 없음
 
 ## 틀린 문제
 
-- 2026-12-29 New Bricks Reading 150 Level 3 Unit 7 17쪽 Choose 3번: 쓴 답 bright, 맞는 답 yummy. 매일 먹고 싶은 케이크는 ‘맛있는’이라는 뜻의 yummy가 어울려요.
-- 2026-12-29 New Bricks Reading 150 Level 3 Unit 7 17쪽 Summary 두 번째 빈칸: 쓴 답 sping, 맞는 답 spring. ‘봄’이라는 뜻의 spring은 p 다음에 r을 써요.
+- 없음
 
 ## 최근 채점 결과
 
-- 2026-12-29 New Bricks Reading 150 Level 3 Unit 7: 10문제 중 8개 맞음. 이야기를 잘 이해하고 대부분의 답을 맞혔어요!
+- 없음
 
 ## 교재
 
