@@ -1,54 +1,121 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>영어 벽돌 쌓기</title>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>영어 벽돌집</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
 <style>
-:root{--sky:#dcecf5;--card:#fff;--ink:#1b2c3d;--soft:#51677a;--line:#a9c0cf;--ground:#7fae6a}
-@media(prefers-color-scheme:dark){:root{--sky:#13212d;--card:#1d2f3e;--ink:#eaf2f7;--soft:#a5bac9;--line:#4a6478;--ground:#4d7a40}}
-*{box-sizing:border-box}body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.55 -apple-system,"Apple SD Gothic Neo",sans-serif;word-break:keep-all}
-main{max-width:1080px;margin:auto;padding:28px 18px 110px}h1,h2,h3,.n{font-family:Jua,sans-serif;font-weight:400;margin:0;line-height:1.25}
-h1{font-size:clamp(32px,8vw,48px)}h2{font-size:24px}.sub{color:var(--soft);margin:6px 0 24px}
-.리딩{--c:#d4452a;--on:#fff}.논픽션{--c:#7a4fb5;--on:#fff}.리스닝{--c:#2470b3;--on:#fff}.라이팅{--c:#f0b429;--on:#1b2c3d}
-.now{background:var(--card);border-radius:16px;padding:20px;margin-bottom:14px}.now h3{font-size:22px;margin:2px 0 4px}
+:root{--sky:#a8dcf8;--card:#fff;--ink:#1b2c3d;--soft:#3d566b;--line:#7fa9c2;--ground:#6fae55;--empty:#e3f4fd}
+@media(prefers-color-scheme:dark){:root{--sky:#12213c;--card:#1e3152;--ink:#eef4fb;--soft:#b3c4d8;--line:#566f92;--ground:#3f7a42;--empty:#182a49}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.5 -apple-system,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1080px;margin:auto;padding:26px 16px 120px}
+h1,h2,h3,.jua{font-family:Jua,sans-serif;font-weight:400;margin:0;line-height:1.25}h1{font-size:20px;color:var(--soft)}h2{font-size:26px}p{margin:0}
+.r{--c:#d4452a;--on:#fff}.n{--c:#7a4fb5;--on:#fff}.l{--c:#2470b3;--on:#fff}.w{--c:#f0b429;--on:#1b2c3d}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
 .tag{display:inline-block;background:var(--c);color:var(--on);border-radius:6px;padding:1px 9px;font-size:14px}
-.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:5px;margin-top:14px}
-.units span{height:34px;border-radius:5px;display:grid;place-items:center;border:2px dashed var(--line);color:var(--soft);font-variant-numeric:tabular-nums}
-.units .d{background:var(--c);color:var(--on);border:0}.units .c{border:3px solid var(--c);color:var(--ink);font-weight:700}
-.walls{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:end;margin-top:34px}@media(max-width:960px){.walls{grid-template-columns:1fr 1fr}}@media(max-width:600px){.walls{grid-template-columns:1fr}}
-.head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}.head span{color:var(--soft);font-size:15px}
-.wall{border-bottom:10px solid var(--ground);padding-bottom:2px}.row{display:grid;grid-template-columns:48px 1fr;align-items:center;margin-top:5px}
-.row>b{font:400 15px/1.15 Jua,sans-serif;color:var(--soft)}.br{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.row:nth-child(even) .br{transform:translateX(-9px)}.row:nth-child(odd) .br{transform:translateX(-1px)}
-button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.b{height:46px;border-radius:5px;border:2px dashed var(--line);background:none;color:var(--soft);font:400 18px Jua,sans-serif;position:relative;padding:0}
-.b.done{background:var(--c);color:var(--on);border:0;box-shadow:inset 0 -5px 0 #0003}.b.now-b{border:3px solid var(--c);color:var(--ink);background:linear-gradient(to top,color-mix(in srgb,var(--c) 45%,var(--card)) var(--p),var(--card) var(--p))}
-.b.q::after{content:"?";position:absolute;right:5px;top:2px;font-size:13px}
-.info{min-height:26px;font-size:15px;color:var(--soft);margin:8px 0 0}
-.key{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--soft);font-size:15px;margin:22px 0 0}
-.log{margin-top:36px}.log ul{list-style:none;padding:0;margin:10px 0}.log li{border-top:1px solid var(--line);padding:10px 0}
-.bar{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:10px 18px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;justify-content:center;align-items:center}
-.bar button{min-height:44px;border-radius:9px;border:2px solid var(--ink);background:none;padding:0 16px}.bar .go{background:var(--ink);color:var(--sky)}[hidden]{display:none!important}
+/* 오늘 숙제 */
+.today h2{font-size:clamp(34px,9vw,46px);margin:2px 0 14px}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.job{background:var(--card);border-radius:18px;padding:18px;display:grid;grid-template-columns:128px 1fr;gap:4px 18px;align-items:end}
+.job .t{align-self:center}.job .u{font-size:34px;margin-top:6px}.job .ti{font-size:18px;line-height:1.35}.job small{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+.job .ok{grid-column:1/-1;margin-top:12px;background:var(--c);color:var(--on);border-radius:12px;min-height:54px;font:400 21px Jua,sans-serif;box-shadow:inset 0 -5px 0 #0002}
+.job .ok:active{transform:translateY(2px)}.did{color:var(--soft);font-size:15px;margin-top:6px}
+.pick{border:2px dashed var(--line);border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;text-align:left;color:var(--soft)}
+.pick b{color:var(--ink);font:400 17px Jua,sans-serif;white-space:nowrap}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;margin-top:12px}
+.photo{margin-top:12px;color:var(--soft);font-size:15px}
+.cam{display:flex;align-items:center;justify-content:center;gap:10px;background:#ffcf3f;color:#17293d;border-radius:16px;min-height:62px;font:400 22px Jua,sans-serif;margin:0 0 8px;box-shadow:inset 0 -5px 0 #0002;max-width:560px;text-decoration:none}.cam svg{width:28px;height:28px}a:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}.photo a{color:inherit;text-underline-offset:3px}.cam+.photo{margin:0 0 16px}a.btn{display:inline-flex;align-items:center;text-decoration:none}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:15px;color:var(--soft)}.key i{display:inline-block;width:24px;height:13px;border-radius:2px;margin-right:6px;vertical-align:-1px}.key .d{background:#d4452a}.key .h{background:repeating-linear-gradient(135deg,#ffcf3f 0 5px,#26313b 5px 10px)}.key .o{background:var(--empty);border:1px solid var(--line)}
+/* 집 */
+.house{display:block;width:100%;text-align:center}.roof{display:block;width:100%;height:auto}.roof polygon,.roof rect{fill:none;stroke:var(--line);stroke-width:2;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}
+.full .roof polygon,.full .roof rect{fill:var(--c);stroke:none}.roof rect{display:none}.full .roof rect{display:inline}.on .roof polygon{stroke:var(--c)}
+.body{display:grid;gap:2px;width:88%;margin:-1px auto 0}.body>span{display:flex;gap:2px}.body i{flex:2;height:12px;border-radius:2px;background:var(--empty);border:1px solid var(--line);font:400 0/1 Jua,sans-serif;display:grid;place-items:center}
+.body>span:nth-child(odd) i:nth-child(odd),.body>span:nth-child(even) i:nth-child(even){flex:3}
+.body i.d{background:var(--c);border-color:transparent;color:var(--on)}.body i.x{border:2px solid var(--c)}.body i.a{background:repeating-linear-gradient(135deg,var(--c) 0 5px,color-mix(in srgb,var(--c) 55%,var(--card)) 5px 9px)}
+.big .body i{height:25px;font-size:13px;color:var(--soft)}.big .body i.d{color:var(--on)}.big .body i.x{color:var(--ink);font-size:15px}
+@media(prefers-reduced-motion:no-preference){.big i.x{animation:p 1.6s ease-in-out infinite}@keyframes p{50%{background:color-mix(in srgb,var(--c) 28%,var(--card))}}.new{animation:dr .45s cubic-bezier(.3,1.5,.6,1)}@keyframes dr{from{transform:translateY(-46px);opacity:0}}}
+.body em{font-style:normal}.body i.h,.un .h i{border:0;background:repeating-linear-gradient(135deg,#ffcf3f 0 5px,#26313b 5px 10px)}.big .h em,.un .h em{background:#fff;color:#1b2c3d;border-radius:4px;padding:1px 5px}
+.who{display:block;height:0;font-size:15px;line-height:1;transform:translateY(-20px);filter:brightness(0) opacity(.22)}.full .who{filter:none}.big .who{font-size:21px;transform:translateY(-27px)}@media(max-width:760px){.lot .who{font-size:17px;transform:translateY(-23px)}}@media(prefers-color-scheme:dark){.house:not(.full) .who{filter:brightness(0) invert(1) opacity(.25)}}
+.flag{display:block;width:max-content;margin:0 auto 4px;background:#ffcf3f;color:#1b2c3d;border-radius:6px;font-size:12px;padding:1px 6px}
+.acts{grid-column:1/-1;display:grid;gap:8px;margin-top:12px}.job .ok{margin:0}.job .ask{background:none;color:var(--ink);border:2px solid var(--c);box-shadow:none}
+#party{border:0;margin:auto;background:var(--card);color:var(--ink);border-radius:22px;padding:26px 40px;text-align:center;font-size:17px;box-shadow:0 0 0 100vmax #0a172299;overflow:visible}#party .pet{font-size:76px;line-height:1.15}#party .jua{font-size:34px}
+#party i{position:fixed;top:-20px;width:26px;height:14px;border-radius:3px;background:var(--c);display:none}@media(prefers-reduced-motion:no-preference){#party i{display:block;animation:fall 2.6s ease-in infinite}@keyframes fall{to{transform:translateY(105vh) rotate(200deg)}}}
+/* 이번 주 */
+.week{margin-top:34px}.head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.head span{color:var(--soft)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);margin-top:10px;border-bottom:8px solid var(--ground)}
+.days div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px;min-height:74px;padding-bottom:3px}.days b{font:400 15px Jua,sans-serif;color:var(--soft);order:-1;margin-bottom:auto;padding:1px 9px;border-radius:9px}.days .t b{background:var(--ink);color:var(--sky)}
+.days i{width:min(78%,60px);height:17px;border-radius:3px;background:var(--c);color:var(--on);font:400 12px/17px Jua,sans-serif;text-align:center}
+/* 동네 */
+.town{margin-top:44px}.sure{background:var(--card);border-radius:14px;padding:14px 16px;margin-top:12px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.btn{border:2px solid var(--ink);border-radius:10px;min-height:44px;padding:0 16px}.go{background:var(--ink);color:var(--sky)}
+.street{margin-top:28px}.street h3{font-size:22px}.lots{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px;align-items:end}.lot{display:grid;grid-template-columns:repeat(3,1fr);gap:0 10px;align-items:end;border-bottom:8px solid var(--ground);padding-top:14px;min-height:112px}
+.lab{display:flex;justify-content:space-between;color:var(--soft);font-size:14px;padding:3px 2px 0}.lab b{font:400 16px Jua,sans-serif;color:var(--ink)}
+.lot .house{position:relative}.q::before{content:"?";position:absolute;right:0;top:0;width:18px;height:18px;border-radius:9px;background:var(--ink);color:var(--sky);font-size:12px;line-height:18px;z-index:1}
+@media(max-width:760px){.lots{grid-template-columns:1fr}.lot{gap:0 18px;padding-top:16px;min-height:0}}
+/* 책 창 */
+dialog{border:0;border-radius:18px;background:var(--card);color:var(--ink);width:min(560px,calc(100vw - 20px));max-height:88dvh;padding:18px;overflow:auto}dialog::backdrop{background:#0a1722a8}
+.dh{display:grid;grid-template-columns:96px 1fr auto;gap:14px;align-items:center}.dh h3{font-size:21px}.close{width:44px;height:44px;font-size:24px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);border-radius:10px;overflow:hidden;margin:14px 0 6px}.seg button{min-height:42px}.seg [aria-pressed=true]{background:var(--ink);color:var(--card)}
+.un button{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;min-height:46px;border-top:1px solid color-mix(in srgb,var(--line) 50%,transparent)}
+.un i{height:28px;border-radius:5px;border:2px dashed var(--line);display:grid;place-items:center;font:400 15px Jua,sans-serif;color:var(--soft)}.un .d i{background:var(--c);color:var(--on);border:0}.un .x i{border:3px solid var(--c);color:var(--ink)}.un small{color:var(--soft)}
+.bar{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;justify-content:center;align-items:center;z-index:2}.bar span{flex:0 1 auto;font-size:15px}.bar .btn{white-space:nowrap}
 </style></head><body><main>
-<h1>영어 벽돌 쌓기</h1><p class="sub" id="sum"></p><section id="now"></section><section class="walls" id="walls"></section>
-<p class="key"><span>꽉 찬 벽돌: 공부했음</span><span>테두리 벽돌: 공부 중</span><span>점선: 아직</span><span id="qk">물음표: 확인 필요</span></p>
-<section class="log"><h2>최근 숙제</h2><ul id="log"></ul></section></main>
-<div class="bar"><span id="msg" role="status"></span><button id="edit">벽돌 고치기</button><button id="copy" class="go" hidden>바뀐 내용 복사</button></div>
+<h1>영어 벽돌집</h1>
+<section class="today"><h2 id="th">오늘 숙제</h2><a class="cam" id="cam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg>숙제 사진 올리기</a><p class="photo">GitHub에 사진을 넣고 초록 버튼을 누르면 채점돼요. 사진과 결과는 로그인한 사람만 봐요. <a id="res">채점 결과 보기</a></p><div class="jobs" id="jobs"></div><div class="picks" id="picks"></div></section>
+<section class="week"><div class="head"><h2>이번 주</h2><span id="wk"></span></div><div class="days" id="days"></div></section>
+<section class="town"><div class="head"><h2>우리 동네</h2><span id="cnt"></span></div><p class="photo" style="margin-top:4px">책 한 권이 집 한 채, 유닛 하나가 벽돌 한 장이에요. 다 쌓으면 동물이 이사 와요.</p><p class="key"><span><i class="d"></i>했음</span><span><i class="h"></i>숙제 중</span><span><i class="o"></i>아직</span></p>
+<div class="sure" id="sure"><span>물음표 집은 짐작으로 표시했어요. 맞나요?</span><button class="btn" id="yes">모두 맞아요</button></div><div id="town"></div></section></main>
+<div id="party" popover="manual" role="status"></div>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<div class="bar" id="bar" hidden><span id="msg" role="status"></span><button class="btn" id="undo">되돌리기</button><a class="btn go" id="save">저장하기</a></div>
 <script>
-const D=/*DATA*/null,W={done:"공부했음",now:"공부 중",next:"아직"},$=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-const first=new Map(D.books.map(b=>[b.book,b.status]));let editing=false;const info={};
-const changed=()=>D.books.filter(b=>b.status!==first.get(b.book));
-function draw(){
- const n=D.books.filter(b=>b.status==="done").length;$("sum").textContent=`지금까지 ${n}권을 쌓았어요. ${D.updated.replaceAll("-",".")} 기준`;
- $("qk").hidden=!D.books.some(b=>b.check);
- $("now").replaceChildren(...D.books.filter(b=>b.status==="now").map(b=>{const c=el("article","now "+b.subject),d=b.done_units||[],t=b.titles||[];c.append(el("span","tag",b.subject+" 공부 중"),el("h3","",b.book));
-  if(t.length){const x=t.findIndex((_,i)=>!d.includes(i+1));c.append(el("div","",x<0?"모든 유닛을 끝냈어요":`이번 유닛은 ${x+1}. ${t[x]}`));const u=el("div","units");t.forEach((s,i)=>{const e=el("span",d.includes(i+1)?"d":i===x?"c":"",i+1);e.title=s;u.append(e)});c.append(u)}return c}));
- $("walls").replaceChildren(...["리딩","리딩 논픽션","리스닝","라이팅"].map(s=>{const sec=el("div",s),bs=D.books.filter(b=>b.subject===s),h=el("div","head");h.append(el("h2","",s),el("span","",`${bs.filter(b=>b.status==="done").length}권 / ${bs.length}권`));
-  const w=el("div","wall");[...new Set(bs.map(b=>b.label))].reverse().forEach(l=>{const r=el("div","row"),g=el("div","br");r.append(el("b","",l),g);bs.filter(b=>b.label===l).forEach(b=>{
-   const e=el("button","b "+(b.status==="now"?"now-b":b.status)+(b.check?" q":""),b.level);e.style.setProperty("--p",(b.titles?Math.round((b.done_units||[]).length/b.titles.length*100):0)+"%");e.setAttribute("aria-label",`${b.book}, ${W[b.status]}`);e.dataset.k=b.book;
-   e.onclick=()=>{if(editing){b.status={next:"now",now:"done",done:"next"}[b.status];delete b.check}info[s]=`${b.book}: ${W[b.status]}`;draw();document.querySelector(`[data-k="${b.book}"]`).focus()};g.append(e)});w.append(r)});
-  sec.append(h,w,el("p","info",info[s]||""));return sec}));
- $("log").replaceChildren(...(D.log.length?D.log.slice(-10).reverse().map(x=>el("li","",`${x.date}  ${x.book} Unit ${x.unit}: ${x.note}`)):[el("li","","숙제 사진을 올리면 여기에 쌓여요.")]));
- $("copy").hidden=!changed().length;$("edit").textContent=editing?"그만 고치기":"벽돌 고치기";$("msg").textContent=editing?(changed().length?`${changed().length}권 바뀜`:"벽돌을 누르면 바뀌어요"):"";
-}
-$("edit").onclick=()=>{editing=!editing;draw()};
-$("copy").onclick=async()=>{const t="진도를 이렇게 고쳐 줘\n"+changed().map(b=>`- ${b.book}: ${W[b.status]}`).join("\n");try{await navigator.clipboard.writeText(t);$("msg").textContent="복사했어요. 채팅에 붙여 넣으세요"}catch{prompt("이 내용을 복사하세요",t)}};
+let D=/*DATA*/null;const BOX="https://github.com/Ildana-CSH/english-bricks-homework/issues",W={done:"다 했음",now:"공부 중",next:"아직"},C={"리딩":"r","리딩 논픽션":"n","리스닝":"l","라이팅":"w"},$=i=>document.getElementById(i);
+const el=(t,c,...k)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...k.filter(x=>x!=null));return e};
+const day=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`,TODAY=day(new Date()),short=s=>s?`${+s.slice(5,7)}월 ${+s.slice(8)}일`:"";
+const KEY="english-bricks";let P={u:{},s:{},ok:false},fresh="",open=null;
+try{P={...P,...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch{}
+let base=new Map(D.books.map(b=>[b.book,b]));
+const PETS=[...new Intl.Segmenter().segment("🐰🦊🐻🐼🐨🐯🦁🐮🐷🐸🐵🐔🐧🦉🐺🦄🐢🐙🐳🐬🦒🐘🦔🐿️🦘🦥🦦🐊🦓🦌🐑🐴🦜🦩🐹🐶")].map(x=>x.segment);
+// 저장된 기록 위에, 이 기기에서 누른 것을 얹어서 본다.
+function was(b,u){return b.status==="done"||u in(b.done||{})?(b.done||{})[u]||"old":(b.hw||[]).includes(u)?"hw":""}
+function view(b){const k=b.book,s=P.s[k],p=P.u[k]||{},done={},hw=[],t=b.titles.length;
+ for(let u=1;u<=t;u++){let x=was(b,u);if(s==="done"&&(!x||x==="hw"))x="old";if(s==="next")x="";if(u in p)x=p[u];if(x==="hw")hw.push(u);else if(x)done[u]=x==="old"?"":x}
+ const n=Object.keys(done).length;return{...b,done,hw,n,status:n===t?"done":n||hw.length||(s||b.status)==="now"?"now":"next",next:b.titles.findIndex((_,i)=>!(i+1 in done)&&!hw.includes(i+1))+1,pet:PETS[D.books.indexOf(b)%PETS.length],check:b.check&&!P.ok&&!s}}
+function clean(){for(const b of D.books){const k=b.book;if(P.s[k]===b.status)delete P.s[k];
+ for(const u in P.u[k]||{})if(!P.s[k]&&(P.u[k][u]===was(b,+u)||(P.u[k][u]>"0"&&P.u[k][u]<"3"&&(b.status==="done"||u in(b.done||{})))))delete P.u[k][u];if(P.u[k]&&!Object.keys(P.u[k]).length)delete P.u[k]}
+ if(!D.books.some(b=>b.check))P.ok=false;try{localStorage.setItem(KEY,JSON.stringify(P))}catch{}}
+function put(k,u,x){const before=view(base.get(k)).status;(P.u[k]??={})[u]=x;fresh=k+u;draw();const v=view(base.get(k));if(before!=="done"&&v.status==="done")party(v)}
+function toggle(k,u){const v=view(base.get(k));put(k,u,u in v.done?"":v.hw.includes(u)?TODAY:"hw")}
+function party(v){const p=$("party");p.replaceChildren(el("div","pet",v.pet),el("div","jua","집 완성!"),el("p","","새 친구가 이사 왔어요"),...Array.from({length:18},(_,i)=>{const b=el("i",Object.values(C)[i%4]);b.style.left=(i*5.6)+"%";b.style.animationDelay=(i%6)*.12+"s";return b}));p.showPopover?.();setTimeout(()=>p.hidePopover?.(),3600)}
+function setStatus(k,s){const was=view(base.get(k)).status;P.s[k]=s;delete P.u[k];fresh="";draw();if(s==="done"&&was!=="done")party(view(base.get(k)))}
+const NS="http://www.w3.org/2000/svg";
+function house(v,big){const h=el(big?"div":"button",`house ${C[v.subject]} ${v.status==="done"?"full":v.status==="now"?"on":""}${big?" big":""}${!big&&v.check?" q":""}`);
+ const s=document.createElementNS(NS,"svg");s.setAttribute("viewBox","0 0 100 36");s.setAttribute("class","roof");s.setAttribute("aria-hidden","true");const r=document.createElementNS(NS,"rect");for(const[a,b]of Object.entries({x:72,y:3,width:9,height:18}))r.setAttribute(a,b);const p=document.createElementNS(NS,"polygon");p.setAttribute("points","50,2 98,34 2,34");s.append(r,p);
+ const body=el("span","body"),t=v.titles.length;for(let row=Math.ceil(t/4)-1;row>=0;row--){const line=el("span");for(let u=row*4+1;u<=Math.min(t,row*4+4);u++)line.append(el("i",(u in v.done?"d":v.hw.includes(u)?"h":v.status==="now"&&!v.hw.length&&u===v.next?"x":"")+((v.again||[]).includes(u)?" a":"")+(fresh===v.book+u&&u in v.done?" new":""),big?el("em","",u):""));body.append(line)}
+ const pet=el("span","who",v.pet);pet.setAttribute("aria-hidden","true");h.append(s,pet,body);if(!big&&v.hw.length)h.prepend(el("span","flag","숙제 중"));if(!big){h.setAttribute("aria-label",`${v.book}, ${v.n} / ${t} 유닛, ${W[v.status]}${v.hw.length?`, 유닛 ${v.hw.join(", ")} 숙제 중`:""}`);h.onclick=()=>show(v.book)}return h}
+function draw(){clean();const V=D.books.map(view),subs=Object.keys(C),now=V.filter(v=>v.status==="now");
+ $("jobs").replaceChildren(...now.map(v=>{const c=el("article","job "+C[v.subject]),did=Object.keys(v.done).filter(u=>v.done[u]===TODAY),u=v.hw[0],box=el("div","acts"),left=v.titles.length-v.n;
+  for(const h of v.hw){const b=el("button","ok",`유닛 ${h} 다 했어요`);b.onclick=()=>put(v.book,h,TODAY);box.append(b)}
+  if(!v.hw.length&&v.next){const b=el("button","ok ask",`유닛 ${v.next} 숙제로 정하기`);b.onclick=()=>put(v.book,v.next,"hw");box.append(b)}
+  c.append(house(v,true),el("div","t",el("span","tag",v.subject),u?el("div","u jua",`유닛 ${v.hw.join(", ")}`):el("div","u jua",did.length?"오늘 끝!":"쉬는 중"),el("div","ti",u?v.hw.map(h=>v.titles[h-1]).join(" / "):`다음은 유닛 ${v.next}`),el("small","",v.book),el("small","",`지붕까지 벽돌 ${left}장`),did.length?el("p","did",`오늘 유닛 ${did.join(", ")} 했어요`):null),box);return c}));
+ const some=now.some(v=>v.hw.length),today=V.some(v=>Object.values(v.done).includes(TODAY));$("th").textContent=some?"오늘 숙제":today?"오늘 숙제 끝!":"오늘 숙제";
+ $("picks").replaceChildren(...subs.filter(s=>!now.some(v=>v.subject===s)).map(s=>{const n=V.find(v=>v.subject===s&&v.status==="next"),b=el("button","pick "+C[s],el("span","",el("span","tag",s)," 지금 하는 책이 없어요"),el("b","","고르기"));b.onclick=()=>n?show(n.book):$("s"+C[s]).scrollIntoView({behavior:"smooth"});return b}));
+ const m=new Date();m.setDate(m.getDate()-(m.getDay()+6)%7);let sum=0;$("days").replaceChildren(...[..."월화수목금토일"].map((n,i)=>{const d=new Date(m);d.setDate(m.getDate()+i);const k=day(d),e=el("div",k===TODAY?"t":"",el("b","",n));for(const v of V)for(const u in v.done)if(v.done[u]===k){sum++;const x=el("i",C[v.subject],u);x.title=`${v.book} 유닛 ${u}`;e.append(x)}return e}));
+ const dates=new Set(V.flatMap(v=>Object.values(v.done)).filter(Boolean)),q=new Date();let run=0;if(!dates.has(day(q)))q.setDate(q.getDate()-1);while(dates.has(day(q))){run++;q.setDate(q.getDate()-1)}
+ $("wk").textContent=(sum>=D.goal?`${sum}유닛, 목표 달성!`:`${sum} / ${D.goal}유닛`)+(run>1?`, ${run}일 연속`:"");
+ $("cnt").textContent=`집 ${V.filter(v=>v.status==="done").length}채, 벽돌 ${V.reduce((a,v)=>a+v.n,0)}장`;$("sure").hidden=!V.some(v=>v.check);
+ $("town").replaceChildren(...subs.map(s=>{const vs=V.filter(v=>v.subject===s),lots=el("div","lots");for(const l of new Set(vs.map(v=>v.label))){const g=vs.filter(v=>v.label===l);lots.append(el("div","",el("div","lot",...g.map(v=>house(v))),el("div","lab",el("b","",l),`${g.filter(v=>v.status==="done").length} / ${g.length}채`)))}const e=el("div","street",el("h3","",s),lots);e.id="s"+C[s];return e}));
+ const n=lines().length;$("bar").hidden=!n;$("msg").textContent="아직 이 기기에만 있어요";$("save").href=BOX+"/new?title="+encodeURIComponent("진도 고치기")+"&body="+encodeURIComponent("초록 버튼을 누르면 저장돼요.\n\n"+lines().join("\n"));if(open)sheet();fresh=""}
+function show(k){open=k;sheet();$("dlg").showModal()}
+function sheet(){const v=view(base.get(open)),g=$("dlg"),y=g.scrollTop;g.className=C[v.subject];const t=el("h3","",v.book);t.id="dt";const x=el("button","close","×");x.setAttribute("aria-label","닫기");x.onclick=()=>g.close();
+ const seg=el("div","seg",...["next","now","done"].map(s=>{const b=el("button","",W[s]);b.setAttribute("aria-pressed",v.status===s);b.onclick=()=>setStatus(v.book,s);return b}));
+ const un=el("div","un",...v.titles.map((n,i)=>{const u=i+1,on=u in v.done,hw=v.hw.includes(u),b=el("button",on?"d":hw?"h":!v.hw.length&&v.status==="now"&&u===v.next?"x":"",el("i","",el("em","",u)),el("span","",n),el("small","",(v.again||[]).includes(u)?"다시 보기":on?short(v.done[u])||"했음":hw?"숙제 중":""));b.dataset.u=u;b.onclick=()=>{toggle(v.book,u);g.querySelector(`[data-u="${u}"]`).focus({preventScroll:true})};return b}));
+ const hint=el("p","photo","유닛을 누를 때마다 숙제 중, 했음, 빈칸으로 바뀌어요.");g.replaceChildren(el("div","dh",house(v),el("div","",t,el("p","photo",`${v.n} / ${v.titles.length}유닛`)),x),seg,hint,un);g.querySelector(".house").onclick=null;g.scrollTop=y}
+$("dlg").onclose=()=>{open=null};$("dlg").onclick=e=>{if(e.target===$("dlg"))$("dlg").close()};
+function lines(){const o=P.ok?["- 물음표 집은 모두 맞아"]:[];for(const b of D.books){const k=b.book,x=[];if(P.s[k])x.push(W[P.s[k]]);const g={};for(const[u,d]of Object.entries(P.u[k]||{}))(g[d]??=[]).push(u);for(const[d,u]of Object.entries(g))x.push(`유닛 ${u.join(", ")} `+(d==="hw"?"숙제 중":d?`했음 (${d})`:"빈칸"));if(x.length)o.push(`- ${k}: ${x.join(" / ")}`)}return o}
+$("yes").onclick=()=>{P.ok=true;draw()};$("undo").onclick=()=>{P={u:{},s:{},ok:false};draw()};
+$("cam").href=BOX+"/new?title="+encodeURIComponent("숙제 사진");$("res").href=BOX+"?q=is%3Aissue";
+// 채점이 끝나면 페이지를 새로 올리기 전에도 벽돌이 보이게, 저장소의 진도를 바로 읽는다.
+let at=0;async function sync(){if(document.hidden||Date.now()-at<20000)return;at=Date.now();try{const r=await fetch("https://api.github.com/repos/Ildana-CSH/english-bricks/contents/progress.json",{headers:{Accept:"application/vnd.github.raw+json"},cache:"no-cache"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.books)||JSON.stringify(d)===JSON.stringify(D))return;
+ const full=new Set(D.books.map(view).filter(v=>v.status==="done").map(v=>v.book));D=d;base=new Map(d.books.map(b=>[b.book,b]));draw();const v=d.books.map(view).find(v=>v.status==="done"&&!full.has(v.book));if(v)party(v)}catch{}}
+document.addEventListener("visibilitychange",sync);setInterval(sync,90000);sync();
 draw();
 </script></body></html>

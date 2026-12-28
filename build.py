@@ -1,17 +1,18 @@
-"""progress.json을 읽어 index.html(보는 페이지)과 README.md(GPT가 읽는 글)를 만든다.  실행: python3 build.py"""
+"""progress.json을 읽어 index.html을 만든다. 여기 있는 것은 모두 공개된다. 이름, 사진, 틀린 문제는 넣지 않는다."""
 import json
 from pathlib import Path
-here = Path(__file__).parent
-data = json.loads((here / "progress.json").read_text())
-safe = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
-(here / "index.html").write_text((here / "template.html").read_text().replace("/*DATA*/null", safe))
-WORD = {"done": "공부했음", "now": "공부 중", "next": "아직"}
-out = ["# 영어 진도", "", f"마지막 수정: {data['updated']}", "", "## 지금 공부 중", ""]
-for b in (b for b in data["books"] if b["status"] == "now"):
-    d, t = b.get("done_units", []), b.get("titles", [])
-    nxt = next((i for i in range(1, len(t) + 1) if i not in d), None)
-    out.append(f"- {b['subject']}: {b['book']}" + (f", 끝낸 유닛 {', '.join(map(str, d))}" if d else "") + (f", 다음은 Unit {nxt} {t[nxt-1]}" if nxt else ""))
-out += ["", "## 최근 숙제", ""] + ([f"- {x['date']} {x['book']} Unit {x['unit']}: {x['note']}" for x in data["log"][-20:][::-1]] or ["- 아직 없음"])
-for s in ("리딩", "리딩 논픽션", "리스닝", "라이팅"):
-    out += ["", f"## {s}", ""] + [f"- {b['book']}: {WORD[b['status']]}" + (" (확인 필요)" if b.get("check") else "") for b in data["books"] if b["subject"] == s]
-(here / "README.md").write_text("\n".join(out) + "\n")
+
+HERE = Path(__file__).parent
+KEEP = ("book", "subject", "label", "level", "status", "titles", "done", "hw", "check")
+
+
+def save(data, here=HERE):
+    """공개해도 되는 항목만 골라 저장하고 페이지를 만든다."""
+    data = {"updated": data["updated"], "goal": data["goal"], "books": [{k: b[k] for k in KEEP if k in b} for b in data["books"]]}
+    (here / "progress.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+    safe = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    (here / "index.html").write_text((HERE / "template.html").read_text().replace("/*DATA*/null", safe))
+
+
+if __name__ == "__main__":
+    save(json.loads((HERE / "progress.json").read_text()))
