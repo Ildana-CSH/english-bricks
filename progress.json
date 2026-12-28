@@ -318,11 +318,10 @@
     "3": "",
     "4": "",
     "5": "",
-    "6": ""
+    "6": "",
+    "7": "2026-12-29"
    },
-   "hw": [
-    7
-   ]
+   "hw": []
   },
   {
    "book": "Bricks Reading 170 Nonfiction Level 1",
@@ -865,27 +864,8 @@
    "done": {}
   }
  ],
- "todo": [
-  {
-   "id": "8-1",
-   "date": "2026-12-29",
-   "book": "New Bricks Reading 150 Level 3",
-   "unit": 7,
-   "what": "17~18쪽 풀기",
-   "pages": [
-    "17",
-    "18"
-   ],
-   "other": ""
-  }
- ],
- "left": [
-  {
-   "book": "New Bricks Reading 150 Level 3",
-   "unit": 7,
-   "text": "남은 쪽: 18쪽"
-  }
- ],
+ "todo": [],
+ "left": [],
  "log": [
   {
    "date": "2026-12-29",
@@ -920,6 +900,18 @@
      "m": "봄"
     }
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "book": "New Bricks Reading 150 Level 3",
+   "unit": 7,
+   "checked": 3,
+   "right": 3,
+   "note": "세 단어를 모두 정확하게 잘 썼어!",
+   "wrong": [],
+   "unclear": [],
+   "blank": [],
+   "words": []
   }
  ]
 }

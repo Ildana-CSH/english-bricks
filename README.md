@@ -6,15 +6,15 @@
 
 ## 지금 숙제
 
-- 리딩: New Bricks Reading 150 Level 3 Unit 7 Sherry and the Strawberry Festival (남은 쪽: 18쪽)
+- 없음
 
 ## 선생님이 내준 할 일
 
-- 2026-12-29 New Bricks Reading 150 Level 3 Unit 7: 17~18쪽 풀기
+- 없음
 
 ## 이번 주에 한 유닛
 
-- 없음
+- 2026-12-29 New Bricks Reading 150 Level 3 Unit 7
 
 ## 다시 볼 단어
 
@@ -28,6 +28,7 @@
 
 ## 최근 채점 결과
 
+- 2026-12-29 New Bricks Reading 150 Level 3 Unit 7: 3문제 중 3개 맞음. 세 단어를 모두 정확하게 잘 썼어!
 - 2026-12-29 New Bricks Reading 150 Level 3 Unit 7: 10문제 중 8개 맞음. 딸기 축제 이야기를 잘 이해하고 대부분의 답을 맞혔어요.
 
 ## 교재
