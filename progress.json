@@ -670,12 +670,11 @@
     "3": "",
     "4": "",
     "5": "",
-    "6": ""
+    "6": "",
+    "7": "2026-12-29",
+    "8": "2026-12-29"
    },
-   "hw": [
-    7,
-    8
-   ]
+   "hw": []
   },
   {
    "book": "Bricks Listening High Beginner 200 Level 3",
@@ -874,26 +873,7 @@
    "done": {}
   }
  ],
- "todo": [
-  {
-   "id": "11-7",
-   "date": "2026-12-29",
-   "book": "Bricks Listening High Beginner 200 Level 2",
-   "unit": 7,
-   "what": "유닛 7 풀기",
-   "pages": [],
-   "other": ""
-  },
-  {
-   "id": "11-8",
-   "date": "2026-12-29",
-   "book": "Bricks Listening High Beginner 200 Level 2",
-   "unit": 8,
-   "what": "유닛 8 풀기",
-   "pages": [],
-   "other": ""
-  }
- ],
+ "todo": [],
  "left": [
   {
    "book": "Bricks Writing 150 Level 1",

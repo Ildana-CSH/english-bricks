@@ -6,17 +6,16 @@
 
 ## 지금 숙제
 
-- 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 7 Complex
-- 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 8 Pajama Party
 - 라이팅: Bricks Writing 150 Level 1 Unit 1 About Me (안 푼 문제: 7쪽 And You? 자기소개 쓰기)
 
 ## 선생님이 내준 할 일
 
-- 2026-12-29 Bricks Listening High Beginner 200 Level 2 Unit 7: 유닛 7 풀기
-- 2026-12-29 Bricks Listening High Beginner 200 Level 2 Unit 8: 유닛 8 풀기
+- 없음
 
 ## 이번 주에 한 유닛
 
+- 2026-12-29 Bricks Listening High Beginner 200 Level 2 Unit 7
+- 2026-12-29 Bricks Listening High Beginner 200 Level 2 Unit 8
 - 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 4
 - 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 5
 - 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 6
