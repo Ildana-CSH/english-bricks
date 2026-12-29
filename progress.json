@@ -25,8 +25,7 @@
     "My Father’s Friend",
     "Please, Thomas!",
     "A Super Find"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Reading 100 Level 2",
@@ -51,8 +50,7 @@
     "Super Animals",
     "A Change for the Better",
     "Our Friend"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Reading 100 Level 3",
@@ -77,8 +75,7 @@
     "Fright Night",
     "Fun and Money",
     "Meet Letty Letter"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Reading 100 Nonfiction Level 1",
@@ -103,8 +100,7 @@
     "Lights Out for Birds!",
     "The Day of the Dead",
     "Happy Summer Christmas!"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Reading 100 Nonfiction Level 2",
@@ -129,8 +125,7 @@
     "Have a Good Sleep",
     "An Ocean Food Chain",
     "Plastics in the Ocean"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Reading 100 Nonfiction Level 3",
@@ -155,8 +150,7 @@
     "Future Cars",
     "Plants in the Sahara",
     "Animals in the Arctic"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Reading 120 Nonfiction Level 1",
@@ -190,8 +184,7 @@
     "5": "2026-12-29",
     "6": "2026-12-29"
    },
-   "hw": [],
-   "check": true
+   "hw": []
   },
   {
    "book": "Bricks Reading 120 Nonfiction Level 2",
@@ -270,8 +263,7 @@
     "How Bottles Make Music",
     "The Last Sun",
     "Our Sun"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "New Bricks Reading 150 Level 2",
@@ -296,8 +288,7 @@
     "Amazing People with Disabilities",
     "Steve Writes a Scary Story",
     "Monsters in Books"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "New Bricks Reading 150 Level 3",
@@ -521,8 +512,7 @@
     "At School",
     "Weather",
     "Dates"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Easy Listening 100 Level 2",
@@ -543,8 +533,7 @@
     "My Dream Job",
     "Shopping",
     "Last Week"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Easy Listening 100 Level 3",
@@ -565,15 +554,14 @@
     "Phone Calls",
     "Tall, Taller, the Tallest",
     "On Vacation"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Listening Beginner 150 Level 1",
    "subject": "리스닝",
    "label": "150",
    "level": 1,
-   "status": "next",
+   "status": "done",
    "titles": [
     "Feelings",
     "People in Town",
@@ -588,14 +576,14 @@
     "Having Fun!",
     "Songs from Musicals"
    ],
-   "done": {}
+   "hw": []
   },
   {
    "book": "Bricks Listening Beginner 150 Level 2",
    "subject": "리스닝",
    "label": "150",
    "level": 2,
-   "status": "next",
+   "status": "done",
    "titles": [
     "Body and Sense",
     "Foods",
@@ -610,14 +598,14 @@
     "All About Shoes",
     "Look at the Sky!"
    ],
-   "done": {}
+   "hw": []
   },
   {
    "book": "Bricks Listening Beginner 150 Level 3",
    "subject": "리스닝",
    "label": "150",
    "level": 3,
-   "status": "next",
+   "status": "done",
    "titles": [
     "Countries in the World",
     "Math",
@@ -632,14 +620,14 @@
     "Women and Men",
     "Tales"
    ],
-   "done": {}
+   "hw": []
   },
   {
    "book": "Bricks Listening High Beginner 200 Level 1",
    "subject": "리스닝",
    "label": "200",
    "level": 1,
-   "status": "next",
+   "status": "done",
    "titles": [
     "Cooking",
     "Buying and Selling",
@@ -654,7 +642,7 @@
     "Life Safety",
     "Weather"
    ],
-   "done": {}
+   "hw": []
   },
   {
    "book": "Bricks Listening High Beginner 200 Level 2",
@@ -730,8 +718,7 @@
     "Free Time",
     "Insect Report",
     "Last Weekend"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Writing 100 Level 2",
@@ -752,8 +739,7 @@
     "World Trip",
     "Let’s Move",
     "Characters"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Writing 100 Level 3",
@@ -774,8 +760,7 @@
     "Animal Report",
     "What Happened?",
     "Our Dreams"
-   ],
-   "check": true
+   ]
   },
   {
    "book": "Bricks Writing 150 Level 1",

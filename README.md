@@ -56,10 +56,10 @@
 - 리스닝: Bricks Easy Listening 100 Level 1, 다 했음
 - 리스닝: Bricks Easy Listening 100 Level 2, 다 했음
 - 리스닝: Bricks Easy Listening 100 Level 3, 다 했음
-- 리스닝: Bricks Listening Beginner 150 Level 1, 아직
-- 리스닝: Bricks Listening Beginner 150 Level 2, 아직
-- 리스닝: Bricks Listening Beginner 150 Level 3, 아직
-- 리스닝: Bricks Listening High Beginner 200 Level 1, 아직
+- 리스닝: Bricks Listening Beginner 150 Level 1, 다 했음
+- 리스닝: Bricks Listening Beginner 150 Level 2, 다 했음
+- 리스닝: Bricks Listening Beginner 150 Level 3, 다 했음
+- 리스닝: Bricks Listening High Beginner 200 Level 1, 다 했음
 - 리스닝: Bricks Listening High Beginner 200 Level 2, 공부 중
 - 리스닝: Bricks Listening High Beginner 200 Level 3, 아직
 - 라이팅: Bricks Writing 100 Level 1, 다 했음
