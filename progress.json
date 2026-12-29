@@ -163,7 +163,7 @@
    "subject": "리딩 논픽션",
    "label": "120",
    "level": 1,
-   "status": "done",
+   "status": "now",
    "titles": [
     "Big Changes",
     "The King of Winter",
@@ -182,6 +182,15 @@
     "Crazy Music Makers",
     "What Is Pungmul ?"
    ],
+   "done": {
+    "1": "",
+    "2": "",
+    "3": "",
+    "4": "2026-12-29",
+    "5": "2026-12-29",
+    "6": "2026-12-29"
+   },
+   "hw": [],
    "check": true
   },
   {
@@ -189,7 +198,7 @@
    "subject": "리딩 논픽션",
    "label": "120",
    "level": 2,
-   "status": "done",
+   "status": "next",
    "titles": [
     "Hey, Joey!",
     "Staying Cool",
@@ -208,14 +217,15 @@
     "How Do You Travel?",
     "True Heroes"
    ],
-   "check": true
+   "done": {},
+   "hw": []
   },
   {
    "book": "Bricks Reading 120 Nonfiction Level 3",
    "subject": "리딩 논픽션",
    "label": "120",
    "level": 3,
-   "status": "done",
+   "status": "next",
    "titles": [
     "A Firefly, Glows!",
     "I Am a Snail",
@@ -234,7 +244,8 @@
     "Three, Two, One… Blast Off!",
     "Suit Up for Spacewalks!"
    ],
-   "check": true
+   "done": {},
+   "hw": []
   },
   {
    "book": "New Bricks Reading 150 Level 1",
@@ -318,11 +329,10 @@
     "3": "",
     "4": "",
     "5": "",
-    "6": ""
+    "6": "",
+    "7": "2026-12-29"
    },
-   "hw": [
-    7
-   ]
+   "hw": []
   },
   {
    "book": "Bricks Reading 170 Nonfiction Level 1",
@@ -651,7 +661,7 @@
    "subject": "리스닝",
    "label": "200",
    "level": 2,
-   "status": "next",
+   "status": "now",
    "titles": [
     "Lost and Found",
     "Healthy Food",
@@ -666,7 +676,19 @@
     "Water",
     "Games"
    ],
-   "done": {}
+   "done": {
+    "1": "",
+    "2": "",
+    "3": "",
+    "4": "",
+    "5": "",
+    "6": ""
+   },
+   "hw": [
+    7,
+    8
+   ],
+   "check": true
   },
   {
    "book": "Bricks Listening High Beginner 200 Level 3",
@@ -761,7 +783,7 @@
    "subject": "라이팅",
    "label": "150",
    "level": 1,
-   "status": "next",
+   "status": "now",
    "titles": [
     "About Me",
     "My Friend",
@@ -772,7 +794,9 @@
     "Snacks",
     "Dear Teacher"
    ],
-   "done": {}
+   "done": {},
+   "hw": [],
+   "check": true
   },
   {
    "book": "Bricks Writing 150 Level 2",
@@ -867,87 +891,20 @@
  ],
  "todo": [
   {
-   "id": "11-1",
-   "date": "2026-12-29",
-   "book": "New Bricks Reading 150 Level 3",
-   "unit": 5,
-   "what": "본책과 워크북 유닛 5 풀기",
-   "pages": [],
-   "other": ""
-  },
-  {
-   "id": "11-2",
-   "date": "2026-12-29",
-   "book": "New Bricks Reading 150 Level 3",
-   "unit": 6,
-   "what": "본책과 워크북 유닛 6 풀기",
-   "pages": [],
-   "other": ""
-  },
-  {
-   "id": "11-3",
-   "date": "2026-12-29",
-   "book": "New Bricks Reading 150 Level 3",
-   "unit": 7,
-   "what": "본책과 워크북 유닛 7 풀기",
-   "pages": [],
-   "other": ""
-  },
-  {
-   "id": "11-4",
-   "date": "2026-12-29",
-   "book": "Bricks Reading 120 Nonfiction Level 1",
-   "unit": 4,
-   "what": "워크북 유닛 4 풀기",
-   "pages": [],
-   "other": ""
-  },
-  {
-   "id": "11-5",
-   "date": "2026-12-29",
-   "book": "Bricks Reading 120 Nonfiction Level 1",
-   "unit": 5,
-   "what": "워크북 유닛 5 풀기",
-   "pages": [],
-   "other": ""
-  },
-  {
-   "id": "11-6",
-   "date": "2026-12-29",
-   "book": "Bricks Reading 120 Nonfiction Level 1",
-   "unit": 6,
-   "what": "워크북 유닛 6 풀기",
-   "pages": [],
-   "other": ""
-  },
-  {
    "id": "11-7",
    "date": "2026-12-29",
-   "book": "Bricks Reading 120 Nonfiction Level 1",
+   "book": "Bricks Listening High Beginner 200 Level 2",
    "unit": 7,
-   "what": "워크북 유닛 7 풀기",
+   "what": "유닛 7 풀기",
    "pages": [],
    "other": ""
   },
   {
    "id": "11-8",
    "date": "2026-12-29",
-   "book": "",
-   "unit": 0,
-   "what": "Bricks Writing 150 본책 13쪽, 워크북 5~6쪽 풀기",
-   "pages": [
-    "본책 13",
-    "워크북 5",
-    "워크북 6"
-   ],
-   "other": ""
-  },
-  {
-   "id": "11-9",
-   "date": "2026-12-29",
-   "book": "",
-   "unit": 0,
-   "what": "Listening 200 유닛 7, 8 풀기",
+   "book": "Bricks Listening High Beginner 200 Level 2",
+   "unit": 8,
+   "what": "유닛 8 풀기",
    "pages": [],
    "other": ""
   }
