@@ -10,7 +10,15 @@
 
 ## 선생님이 내준 할 일
 
-- 없음
+- 2026-12-29 New Bricks Reading 150 Level 3 Unit 5: 본책과 워크북 유닛 5 풀기
+- 2026-12-29 New Bricks Reading 150 Level 3 Unit 6: 본책과 워크북 유닛 6 풀기
+- 2026-12-29 New Bricks Reading 150 Level 3 Unit 7: 본책과 워크북 유닛 7 풀기
+- 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 4: 워크북 유닛 4 풀기
+- 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 5: 워크북 유닛 5 풀기
+- 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 6: 워크북 유닛 6 풀기
+- 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 7: 워크북 유닛 7 풀기
+- 2026-12-29 Bricks Writing 150 본책 13쪽, 워크북 5~6쪽 풀기
+- 2026-12-29 Listening 200 유닛 7, 8 풀기
 
 ## 이번 주에 한 유닛
 
