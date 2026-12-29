@@ -8,6 +8,7 @@
 
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 7 Complex
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 8 Pajama Party
+- 라이팅: Bricks Writing 150 Level 1 Unit 1 About Me (안 푼 문제: 7쪽 And You? 자기소개 쓰기)
 
 ## 선생님이 내준 할 일
 
@@ -23,15 +24,15 @@
 
 ## 다시 볼 단어
 
-- 없음
+- myself: 나 자신 (Bricks Writing 150 Level 1 Unit 1)
 
 ## 틀린 문제
 
-- 없음
+- 2026-12-29 Bricks Writing 150 Level 1 Unit 1 11쪽 B Introduction: 쓴 답 my self, 맞는 답 myself. ‘나 자신’이라는 뜻의 myself는 붙여서 쓰는 한 단어예요.
 
 ## 최근 채점 결과
 
-- 없음
+- 2026-12-29 Bricks Writing 150 Level 1 Unit 1: 21문제 중 17개 맞음. 그림을 보고 알맞은 표현을 잘 골라 썼어요!
 
 ## 교재
 

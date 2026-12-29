@@ -779,7 +779,9 @@
     "Dear Teacher"
    ],
    "done": {},
-   "hw": []
+   "hw": [
+    1
+   ]
   },
   {
    "book": "Bricks Writing 150 Level 2",
@@ -892,6 +894,43 @@
    "other": ""
   }
  ],
- "left": [],
- "log": []
+ "left": [
+  {
+   "book": "Bricks Writing 150 Level 1",
+   "unit": 1,
+   "text": "안 푼 문제: 7쪽 And You? 자기소개 쓰기"
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-29",
+   "book": "Bricks Writing 150 Level 1",
+   "unit": 1,
+   "checked": 21,
+   "right": 17,
+   "note": "그림을 보고 알맞은 표현을 잘 골라 썼어요!",
+   "wrong": [
+    {
+     "q": "11쪽 B Introduction",
+     "a": "my self",
+     "c": "myself",
+     "why": "‘나 자신’이라는 뜻의 myself는 붙여서 쓰는 한 단어예요."
+    }
+   ],
+   "unclear": [
+    "9쪽 Writing Model 2번",
+    "A 네 번째 문장",
+    "11쪽 B Body"
+   ],
+   "blank": [
+    "7쪽 And You? 자기소개 쓰기"
+   ],
+   "words": [
+    {
+     "w": "myself",
+     "m": "나 자신"
+    }
+   ]
+  }
+ ]
 }
