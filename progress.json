@@ -777,10 +777,10 @@
     "Snacks",
     "Dear Teacher"
    ],
-   "done": {},
-   "hw": [
-    1
-   ]
+   "done": {
+    "1": "2026-12-29"
+   },
+   "hw": []
   },
   {
    "book": "Bricks Writing 150 Level 2",
@@ -874,13 +874,7 @@
   }
  ],
  "todo": [],
- "left": [
-  {
-   "book": "Bricks Writing 150 Level 1",
-   "unit": 1,
-   "text": "안 푼 문제: 7쪽 And You? 자기소개 쓰기"
-  }
- ],
+ "left": [],
  "log": [
   {
    "date": "2026-12-29",

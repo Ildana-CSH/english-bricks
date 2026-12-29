@@ -6,7 +6,7 @@
 
 ## 지금 숙제
 
-- 라이팅: Bricks Writing 150 Level 1 Unit 1 About Me (안 푼 문제: 7쪽 And You? 자기소개 쓰기)
+- 없음
 
 ## 선생님이 내준 할 일
 
@@ -19,6 +19,7 @@
 - 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 4
 - 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 5
 - 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 6
+- 2026-12-29 Bricks Writing 150 Level 1 Unit 1
 - 2026-12-29 New Bricks Reading 150 Level 3 Unit 7
 
 ## 다시 볼 단어
