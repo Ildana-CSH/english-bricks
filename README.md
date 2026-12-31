@@ -14,7 +14,6 @@
 - 2026-12-31 Bricks Writing 150 본책 21, 29쪽과 워크북 9, 10, 13, 14쪽 풀기
 - 2026-12-31 Bricks Listening High Beginner 200 Level 2 Unit 9: 유닛 9 풀기
 - 2026-12-31 Bricks Listening High Beginner 200 Level 2 Unit 10: 유닛 10 풀기
-- 2026-12-31 Grammar 본책 6~9쪽과 워크북 3, 4쪽 풀기
 
 ## 이번 주에 한 유닛
 
