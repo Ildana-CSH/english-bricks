@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "goal": 6,
  "books": [
   {
@@ -184,7 +184,11 @@
     "5": "2026-12-29",
     "6": "2026-12-29"
    },
-   "hw": []
+   "hw": [
+    7,
+    8,
+    9
+   ]
   },
   {
    "book": "Bricks Reading 120 Nonfiction Level 2",
@@ -323,7 +327,10 @@
     "6": "",
     "7": "2026-12-29"
    },
-   "hw": []
+   "hw": [
+    8,
+    9
+   ]
   },
   {
    "book": "Bricks Reading 170 Nonfiction Level 1",
@@ -674,7 +681,10 @@
     "7": "2026-12-29",
     "8": "2026-12-29"
    },
-   "hw": []
+   "hw": [
+    9,
+    10
+   ]
   },
   {
    "book": "Bricks Listening High Beginner 200 Level 3",
@@ -873,7 +883,103 @@
    "done": {}
   }
  ],
- "todo": [],
+ "todo": [
+  {
+   "id": "16-1",
+   "date": "2026-12-31",
+   "book": "New Bricks Reading 150 Level 3",
+   "unit": 8,
+   "what": "본책과 워크북 유닛 8 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "16-2",
+   "date": "2026-12-31",
+   "book": "New Bricks Reading 150 Level 3",
+   "unit": 9,
+   "what": "본책과 워크북 유닛 9 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "16-3",
+   "date": "2026-12-31",
+   "book": "Bricks Reading 120 Nonfiction Level 1",
+   "unit": 7,
+   "what": "워크북 유닛 7 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "16-4",
+   "date": "2026-12-31",
+   "book": "Bricks Reading 120 Nonfiction Level 1",
+   "unit": 8,
+   "what": "워크북 유닛 8 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "16-5",
+   "date": "2026-12-31",
+   "book": "Bricks Reading 120 Nonfiction Level 1",
+   "unit": 9,
+   "what": "워크북 유닛 9 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "16-6",
+   "date": "2026-12-31",
+   "book": "",
+   "unit": 0,
+   "what": "Bricks Writing 150 본책 21, 29쪽과 워크북 9, 10, 13, 14쪽 풀기",
+   "pages": [
+    "본책 21",
+    "본책 29",
+    "워크북 9",
+    "워크북 10",
+    "워크북 13",
+    "워크북 14"
+   ],
+   "other": ""
+  },
+  {
+   "id": "16-7",
+   "date": "2026-12-31",
+   "book": "Bricks Listening High Beginner 200 Level 2",
+   "unit": 9,
+   "what": "유닛 9 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "16-8",
+   "date": "2026-12-31",
+   "book": "Bricks Listening High Beginner 200 Level 2",
+   "unit": 10,
+   "what": "유닛 10 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "16-9",
+   "date": "2026-12-31",
+   "book": "",
+   "unit": 0,
+   "what": "Grammar 본책 6~9쪽과 워크북 3, 4쪽 풀기",
+   "pages": [
+    "본책 6",
+    "본책 7",
+    "본책 8",
+    "본책 9",
+    "워크북 3",
+    "워크북 4"
+   ],
+   "other": ""
+  }
+ ],
  "left": [],
  "log": [
   {
