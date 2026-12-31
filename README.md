@@ -6,7 +6,6 @@
 
 ## 지금 숙제
 
-- 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 7 Food on Your Plate
 - 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 8 Who Eats What?
 - 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 9 What’s in an Apple?
 - 리딩: New Bricks Reading 150 Level 3 Unit 8 Famous Food Festivals
@@ -18,7 +17,6 @@
 
 - 2026-12-31 New Bricks Reading 150 Level 3 Unit 8: 본책과 워크북 유닛 8 풀기
 - 2026-12-31 New Bricks Reading 150 Level 3 Unit 9: 본책과 워크북 유닛 9 풀기
-- 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 7: 워크북 유닛 7 풀기
 - 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 8: 워크북 유닛 8 풀기
 - 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 9: 워크북 유닛 9 풀기
 - 2026-12-31 Bricks Writing 150 본책 21, 29쪽과 워크북 9, 10, 13, 14쪽 풀기
@@ -35,6 +33,7 @@
 - 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 6
 - 2026-12-29 Bricks Writing 150 Level 1 Unit 1
 - 2026-12-29 New Bricks Reading 150 Level 3 Unit 7
+- 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 7
 
 ## 다시 볼 단어
 
