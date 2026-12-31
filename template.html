@@ -11,6 +11,7 @@ h1,h2,h3,.jua{font-family:Jua,sans-serif;font-weight:400;margin:0;line-height:1.
 .r{--c:#d4452a;--on:#fff}.n{--c:#7a4fb5;--on:#fff}.l{--c:#2470b3;--on:#fff}.w{--c:#f0b429;--on:#1b2c3d}.g{--c:#0b7a75;--on:#fff}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
 .tag{display:inline-block;background:var(--c);color:var(--on);border-radius:6px;padding:1px 9px;font-size:14px}
+.bartop{display:flex;justify-content:space-between;align-items:center;gap:12px}#again{min-height:44px;padding:0 14px;border:2px solid var(--line);border-radius:10px;background:var(--card);font-size:15px}#again:disabled{color:var(--soft)}
 /* 오늘 숙제 */
 .today h2{font-size:clamp(34px,9vw,46px);margin:2px 0 14px}
 .jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
@@ -71,7 +72,7 @@ dialog{border:0;border-radius:18px;background:var(--card);color:var(--ink);width
 .un i{height:28px;border-radius:5px;border:2px dashed var(--line);display:grid;place-items:center;font:400 15px Jua,sans-serif;color:var(--soft)}.un .d i{background:var(--c);color:var(--on);border:0}.un .x i{border:3px solid var(--c);color:var(--ink)}.un small{color:var(--soft)}
 .bar{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;justify-content:center;align-items:center;z-index:2}.bar span{flex:0 1 auto;font-size:15px}.bar .btn{white-space:nowrap}
 </style></head><body><main>
-<h1>영어 벽돌집</h1>
+<div class="bartop"><h1>영어 벽돌집</h1><button id="again">새로고침</button></div>
 <section class="today"><h2 id="th">오늘 숙제</h2><div class="cams"><button class="cam" id="cam1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg><span>해야 할 일<small>선생님이 내준 숙제 찍기</small></span></button></div><p class="photo">사진은 로그인한 사람만 봐요. <a id="res">올린 사진 보기</a></p><div id="sent" role="status"></div><ul class="todo" id="todo"></ul><div class="jobs" id="jobs"></div><div class="picks" id="picks"></div></section>
 <section class="week"><div class="head"><h2>이번 주</h2><span id="wk"></span></div><div class="days" id="days"></div></section>
 <section class="week" id="ls" hidden><h2>채점 결과</h2><ul class="list" id="log"></ul></section>
@@ -200,6 +201,8 @@ async function settle(){const{n,l}=saving;let ok=false;for(let i=0;i<60&&!ok;i++
  if(ok&&lines().join("\n")===l){P={u:{},s:{},t:[],ok:false};said="저장됐어요";setTimeout(()=>{said="";bar()},2500)}failed=!ok;draw()}
 try{const w=JSON.parse(localStorage.getItem(SENT));if(w?.n&&token){saving=w;settle()}}catch{}
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&timer)push()});
+// 홈 화면에 깐 앱에는 새로고침이 없다. 저장된 옛 페이지가 아니라 새 페이지를 받아 연다.
+$("again").onclick=async()=>{const b=$("again");b.disabled=true;b.textContent="새로 받고 있어요";try{await fetch(location.href,{cache:"reload",signal:AbortSignal.timeout(10000)});location.reload()}catch{b.disabled=false;b.textContent="인터넷을 확인해 주세요";setTimeout(()=>{b.textContent="새로고침"},3000)}};
 $("save").onclick=e=>{if(!token)return;e.preventDefault();push()};
 $("res").href=BOX+"?q=is%3Aissue";
 // 채점이 끝나면 페이지를 새로 올리기 전에도 벽돌이 보이게, 저장소의 진도를 바로 읽는다.
