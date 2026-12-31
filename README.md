@@ -6,7 +6,6 @@
 
 ## 지금 숙제
 
-- 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 7 Food on Your Plate
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 9 Under the Ground
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 10 Fear
 - 라이팅: Bricks Writing 150 Level 1 Unit 2 My Friend
@@ -28,6 +27,7 @@
 - 2026-12-29 Bricks Reading 120 Nonfiction Level 1 Unit 6
 - 2026-12-29 Bricks Writing 150 Level 1 Unit 1
 - 2026-12-29 New Bricks Reading 150 Level 3 Unit 7
+- 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 7
 - 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 8
 - 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 9
 - 2026-12-31 Grammar Space Beginner 1 Unit 1
