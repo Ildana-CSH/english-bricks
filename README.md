@@ -8,12 +8,15 @@
 
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 9 Under the Ground
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 10 Fear
+- 라이팅: Bricks Writing 150 Level 1 Unit 2 My Friend
+- 라이팅: Bricks Writing 150 Level 1 Unit 3 My Weekend
 
 ## 선생님이 내준 할 일
 
-- 2026-12-31 Bricks Writing 150 본책 21, 29쪽과 워크북 9, 10, 13, 14쪽 풀기
 - 2026-12-31 Bricks Listening High Beginner 200 Level 2 Unit 9: 유닛 9 풀기
 - 2026-12-31 Bricks Listening High Beginner 200 Level 2 Unit 10: 유닛 10 풀기
+- 2026-12-31 Bricks Writing 150 Level 1 Unit 2: 본책 21쪽, 워크북 9~10쪽 풀기
+- 2026-12-31 Bricks Writing 150 Level 1 Unit 3: 본책 29쪽, 워크북 13~14쪽 풀기
 
 ## 이번 주에 한 유닛
 
@@ -27,6 +30,7 @@
 - 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 7
 - 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 8
 - 2026-12-31 Bricks Reading 120 Nonfiction Level 1 Unit 9
+- 2026-12-31 Grammar Space Beginner 1 Unit 1
 - 2026-12-31 New Bricks Reading 150 Level 3 Unit 8
 - 2026-12-31 New Bricks Reading 150 Level 3 Unit 9
 
@@ -80,3 +84,4 @@
 - 라이팅: Bricks Writing 200 Level 1, 아직
 - 라이팅: Bricks Writing 200 Level 2, 아직
 - 라이팅: Bricks Writing 200 Level 3, 아직
+- 문법: Grammar Space Beginner 1, 공부 중
