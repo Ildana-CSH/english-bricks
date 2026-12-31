@@ -879,6 +879,39 @@
     "What’s Next?"
    ],
    "done": {}
+  },
+  {
+   "book": "Grammar Space Beginner 1",
+   "subject": "문법",
+   "label": "Beginner",
+   "level": 1,
+   "status": "now",
+   "titles": [
+    "Harry is my dog.",
+    "This is a dress.",
+    "He has three watches.",
+    "He wants some water.",
+    "He is Bob.",
+    "I’m not a teacher.",
+    "Who is she?",
+    "There is a table.",
+    "This is a bat.",
+    "These are my sneakers.",
+    "My bag is green.",
+    "They are on the sofa.",
+    "He eats bread every day.",
+    "She brushes her teeth.",
+    "We don’t play soccer.",
+    "Do you like carrots?",
+    "What does he like?",
+    "He can play the piano.",
+    "May I sit here?",
+    "Clean your room."
+   ],
+   "done": {
+    "1": "2026-12-31"
+   },
+   "hw": []
   }
  ],
  "todo": [

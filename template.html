@@ -8,7 +8,7 @@
 body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.5 -apple-system,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 main{max-width:1080px;margin:auto;padding:26px 16px 120px}
 h1,h2,h3,.jua{font-family:Jua,sans-serif;font-weight:400;margin:0;line-height:1.25}h1{font-size:20px;color:var(--soft)}h2{font-size:26px}p{margin:0}
-.r{--c:#d4452a;--on:#fff}.n{--c:#7a4fb5;--on:#fff}.l{--c:#2470b3;--on:#fff}.w{--c:#f0b429;--on:#1b2c3d}
+.r{--c:#d4452a;--on:#fff}.n{--c:#7a4fb5;--on:#fff}.l{--c:#2470b3;--on:#fff}.w{--c:#f0b429;--on:#1b2c3d}.g{--c:#0b7a75;--on:#fff}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
 .tag{display:inline-block;background:var(--c);color:var(--on);border-radius:6px;padding:1px 9px;font-size:14px}
 /* 오늘 숙제 */
@@ -33,7 +33,7 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;paddin
 .body i.d{background:var(--c);border-color:transparent;color:var(--on)}.body i.x{border:2px solid var(--c)}.body i.a{background:repeating-linear-gradient(135deg,var(--c) 0 5px,color-mix(in srgb,var(--c) 55%,var(--card)) 5px 9px)}
 .big .body i{height:25px;font-size:13px;color:var(--soft)}.big .body i.d{color:var(--on)}.big .body i.x{color:var(--ink);font-size:15px}
 @media(prefers-reduced-motion:no-preference){.big i.x{animation:p 1.6s ease-in-out infinite}@keyframes p{50%{background:color-mix(in srgb,var(--c) 28%,var(--card))}}.new{animation:dr .45s cubic-bezier(.3,1.5,.6,1)}@keyframes dr{from{transform:translateY(-46px);opacity:0}}}
-.body em{font-style:normal}.body i.h,.un .h i{border:0;background:repeating-linear-gradient(135deg,#ffcf3f 0 5px,#26313b 5px 10px)}.big .h em,.un .h em{background:#fff;color:#1b2c3d;border-radius:4px;padding:1px 5px}
+.body em{font-style:normal}.body i.h,.un .h i{border:0;background:repeating-linear-gradient(135deg,#ffcf3f 0 5px,#26313b 5px 10px)}.big .h em,.un .h em{background:#fff;color:#1b2c3d;border-radius:4px;padding:1px 3px;white-space:nowrap}.big .body i{min-width:0}
 .who{display:block;height:0;font-size:15px;line-height:1;transform:translateY(-20px);filter:brightness(0) opacity(.22)}.full .who{filter:none}.big .who{font-size:21px;transform:translateY(-27px)}@media(max-width:760px){.lot .who{font-size:17px;transform:translateY(-23px)}}@media(prefers-color-scheme:dark){.house:not(.full) .who{filter:brightness(0) invert(1) opacity(.25)}}
 .flag{display:block;width:max-content;margin:0 auto 4px;background:#ffcf3f;color:#1b2c3d;border-radius:6px;font-size:12px;padding:1px 6px}
 .acts{grid-column:1/-1;display:grid;gap:8px;margin-top:12px}.job .ok{margin:0}.job .ask{background:none;color:var(--ink);border:2px solid var(--c);box-shadow:none}
@@ -75,7 +75,7 @@ dialog{border:0;border-radius:18px;background:var(--card);color:var(--ink);width
 <dialog id="key" aria-labelledby="kt"><div class="dh" style="grid-template-columns:1fr auto"><h3 id="kt">처음 한 번만 열쇠를 넣어 주세요</h3><button class="close" id="kx" aria-label="닫기">×</button></div><p class="photo">이 휴대폰이 비공개 숙제함에 사진을 넣을 수 있게 하는 열쇠예요. 이 휴대폰에만 저장돼요.</p><ol><li><a id="kl" target="_blank" rel="noopener">GitHub에서 열쇠 만들기</a>를 눌러요.</li><li><b>Only select repositories</b>에서 <b>english-bricks-homework</b> 하나만 골라요.</li><li>맨 아래 <b>Generate token</b>을 누르고, 나온 글자를 복사해요.</li></ol><form id="kf"><input id="kv" type="password" autocomplete="current-password" aria-label="열쇠" placeholder="github_pat_…" required><p id="ke" role="alert"></p><button class="btn go">저장하고 카메라 켜기</button></form><p class="photo"><a id="kn">열쇠 없이 GitHub에서 올리기</a></p></dialog>
 <div class="bar" id="bar" hidden><span id="msg" role="status"></span><button class="btn" id="undo">되돌리기</button><a class="btn go" id="save">저장하기</a></div>
 <script>
-let D=/*DATA*/null;const BOX="https://github.com/Ildana-CSH/english-bricks-homework/issues",W={done:"다 했음",now:"공부 중",next:"아직"},C={"리딩":"r","리딩 논픽션":"n","리스닝":"l","라이팅":"w"},$=i=>document.getElementById(i);
+let D=/*DATA*/null;const BOX="https://github.com/Ildana-CSH/english-bricks-homework/issues",W={done:"다 했음",now:"공부 중",next:"아직"},C={"리딩":"r","리딩 논픽션":"n","리스닝":"l","라이팅":"w","문법":"g"},$=i=>document.getElementById(i);
 const el=(t,c,...k)=>{const e=document.createElement(t);if(c)e.className=c;e.append(...k.filter(x=>x!=null));return e};
 const day=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`,TODAY=day(new Date()),short=s=>s?`${+s.slice(5,7)}월 ${+s.slice(8)}일`:"";
 const KEY="english-bricks-2";try{localStorage.removeItem("english-bricks")}catch{}let P={u:{},s:{},t:[],ok:false},fresh="",open=null;
