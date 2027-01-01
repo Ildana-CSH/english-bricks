@@ -1,4 +1,4 @@
-# 영어 진도와 채점 결과
+# 영어 진도
 
 [벽돌집 보기](https://ildana-csh.github.io/english-bricks/)
 
@@ -45,7 +45,7 @@
 - 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9 Unit Test 9번: 쓴 답 d, 맞는 답 b. 두더지는 해로운 곤충을 먹어서 사람들에게 도움을 줘.
 - 2026-12-29 Bricks Writing 150 Level 1 Unit 1 11쪽 B Introduction: 쓴 답 my self, 맞는 답 myself. ‘나 자신’이라는 뜻의 myself는 붙여서 쓰는 한 단어예요.
 
-## 최근 채점 결과
+## 예전 채점 결과
 
 - 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9: 9문제 중 8개 맞음. 푼 문제를 모두 맞혔어!
 - 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9: 10문제 중 9개 맞음. 두더지와 지렁이에 관한 문제를 잘 풀었어!
