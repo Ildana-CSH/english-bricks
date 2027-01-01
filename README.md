@@ -6,13 +6,11 @@
 
 ## 지금 숙제
 
-- 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 10 Fear
 - 라이팅: Bricks Writing 150 Level 1 Unit 2 My Friend
 - 라이팅: Bricks Writing 150 Level 1 Unit 3 My Weekend
 
 ## 선생님이 내준 할 일
 
-- 2026-12-31 Bricks Listening High Beginner 200 Level 2 Unit 10: 유닛 10 풀기
 - 2026-12-31 Bricks Writing 150 Level 1 Unit 2: 본책 21쪽, 워크북 9~10쪽 풀기
 - 2026-12-31 Bricks Writing 150 Level 1 Unit 3: 본책 29쪽, 워크북 13~14쪽 풀기
 
@@ -31,6 +29,7 @@
 - 2026-12-31 Grammar Space Beginner 1 Unit 1
 - 2026-12-31 New Bricks Reading 150 Level 3 Unit 8
 - 2026-12-31 New Bricks Reading 150 Level 3 Unit 9
+- 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 10
 - 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9
 
 ## 다시 볼 단어
@@ -90,3 +89,12 @@
 - 라이팅: Bricks Writing 200 Level 2, 아직
 - 라이팅: Bricks Writing 200 Level 3, 아직
 - 문법: Grammar Space Beginner 1, 공부 중
+- 리딩: New Bricks Reading 250 Level 1, 아직
+- 리딩: New Bricks Reading 250 Level 2, 아직
+- 리딩: New Bricks Reading 250 Level 3, 아직
+- 리딩 논픽션: Bricks Reading 240 Nonfiction Level 1, 아직
+- 리딩 논픽션: Bricks Reading 240 Nonfiction Level 2, 아직
+- 리딩 논픽션: Bricks Reading 240 Nonfiction Level 3, 아직
+- 리스닝: Bricks Listening Intermediate 250 Level 1, 아직
+- 리스닝: Bricks Listening Intermediate 250 Level 2, 아직
+- 리스닝: Bricks Listening Intermediate 250 Level 3, 아직
