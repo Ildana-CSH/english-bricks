@@ -6,11 +6,11 @@
 
 ## 지금 숙제
 
-- 라이팅: Bricks Writing 150 Level 1 Unit 3 My Weekend
+- 없음
 
 ## 선생님이 내준 할 일
 
-- 2026-12-31 Bricks Writing 150 Level 1 Unit 3: 본책 29쪽, 워크북 13~14쪽 풀기
+- 없음
 
 ## 이번 주에 한 유닛
 
@@ -30,6 +30,7 @@
 - 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 10
 - 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9
 - 2027-01-01 Bricks Writing 150 Level 1 Unit 2
+- 2027-01-01 Bricks Writing 150 Level 1 Unit 3
 
 ## 다시 볼 단어
 
