@@ -105,7 +105,7 @@ const day=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${Str
 const KEY="english-bricks-2";try{localStorage.removeItem("english-bricks")}catch{}let P={u:{},s:{},t:[],ok:false},fresh="",open=null;
 try{P={...P,...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch{}
 let base=new Map(D.books.map(b=>[b.book,b]));
-const PETS=[...new Intl.Segmenter().segment("🐰🦊🐻🐼🐨🐯🦁🐮🐷🐸🐵🐔🐧🦉🐺🦄🐢🐙🐳🐬🦒🐘🦔🐿️🦘🦥🦦🐊🦓🦌🐑🐴🦜🦩🐹🐶🐰🦚🦢🦫🦭🐡🦀🦋🐝🐞")].map(x=>x.segment);
+const PETS=[...new Intl.Segmenter().segment("🐰🦊🐻🐼🐨🐯🦁🐮🐷🐸🐵🐔🐧🦉🐺🦄🐢🐙🐳🐬🦒🐘🦔🐿️🦘🦥🦦🐊🦓🦌🐑🐴🦜🦩🐹🐶🐰🦚🦢🦫🦭🐡🦀🦋🐝🐞🐌🦎🐪")].map(x=>x.segment);
 // 저장된 기록 위에, 이 기기에서 누른 것을 얹어서 본다.
 function was(b,u){return b.status==="done"||u in(b.done||{})?(b.done||{})[u]||"old":(b.hw||[]).includes(u)?"hw":""}
 function view(b){const k=b.book,s=P.s[k],p=P.u[k]||{},done={},hw=[],t=b.titles.length;

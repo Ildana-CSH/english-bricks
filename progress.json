@@ -1078,9 +1078,72 @@
    ]
   },
   {
-   "book": "Bricks Listening Intermediate 250 Level 1",
+   "book": "Bricks Listening 250 Level 1",
    "subject": "리스닝",
    "label": "250",
+   "level": 1,
+   "status": "next",
+   "titles": [
+    "Greeting",
+    "School Life",
+    "Family and Neighbors",
+    "Hobbies",
+    "Birthday Party",
+    "Time",
+    "Making Appointments",
+    "Weather",
+    "Telephone",
+    "Shopping",
+    "Activities",
+    "Asking Directions"
+   ]
+  },
+  {
+   "book": "Bricks Listening 250 Level 2",
+   "subject": "리스닝",
+   "label": "250",
+   "level": 2,
+   "status": "next",
+   "titles": [
+    "What I Want to Be",
+    "Seasons",
+    "Holidays",
+    "Restaurant",
+    "Sports",
+    "Movies",
+    "Travel",
+    "Country vs. Town",
+    "Kinds of Letters",
+    "Television",
+    "Colds",
+    "Great Men"
+   ]
+  },
+  {
+   "book": "Bricks Listening 250 Level 3",
+   "subject": "리스닝",
+   "label": "250",
+   "level": 3,
+   "status": "next",
+   "titles": [
+    "Music",
+    "At the Airport",
+    "Fashion and Beauty",
+    "Internet",
+    "Exams",
+    "Dating",
+    "Language",
+    "Volunteering",
+    "Science and Scientists",
+    "Superstitions",
+    "Preserving the Earth",
+    "U.S.A."
+   ]
+  },
+  {
+   "book": "Bricks Listening Intermediate 250 Level 1",
+   "subject": "리스닝",
+   "label": "Intermediate 250",
    "level": 1,
    "status": "next",
    "titles": [
@@ -1101,7 +1164,7 @@
   {
    "book": "Bricks Listening Intermediate 250 Level 2",
    "subject": "리스닝",
-   "label": "250",
+   "label": "Intermediate 250",
    "level": 2,
    "status": "next",
    "titles": [
@@ -1122,7 +1185,7 @@
   {
    "book": "Bricks Listening Intermediate 250 Level 3",
    "subject": "리스닝",
-   "label": "250",
+   "label": "Intermediate 250",
    "level": 3,
    "status": "next",
    "titles": [
