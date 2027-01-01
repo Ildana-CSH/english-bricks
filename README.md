@@ -6,14 +6,12 @@
 
 ## 지금 숙제
 
-- 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 9 Under the Ground (안 푼 문제: 63쪽 Unit Test 6번, Unit Test 6번, Unit Test 9번)
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 10 Fear
 - 라이팅: Bricks Writing 150 Level 1 Unit 2 My Friend
 - 라이팅: Bricks Writing 150 Level 1 Unit 3 My Weekend
 
 ## 선생님이 내준 할 일
 
-- 2026-12-31 Bricks Listening High Beginner 200 Level 2 Unit 9: 유닛 9 풀기
 - 2026-12-31 Bricks Listening High Beginner 200 Level 2 Unit 10: 유닛 10 풀기
 - 2026-12-31 Bricks Writing 150 Level 1 Unit 2: 본책 21쪽, 워크북 9~10쪽 풀기
 - 2026-12-31 Bricks Writing 150 Level 1 Unit 3: 본책 29쪽, 워크북 13~14쪽 풀기
@@ -33,6 +31,7 @@
 - 2026-12-31 Grammar Space Beginner 1 Unit 1
 - 2026-12-31 New Bricks Reading 150 Level 3 Unit 8
 - 2026-12-31 New Bricks Reading 150 Level 3 Unit 9
+- 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9
 
 ## 다시 볼 단어
 
