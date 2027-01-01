@@ -6,7 +6,7 @@
 
 ## 지금 숙제
 
-- 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 9 Under the Ground (안 푼 문제: 63쪽 Unit Test 6번)
+- 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 9 Under the Ground (안 푼 문제: 63쪽 Unit Test 6번, Unit Test 6번, Unit Test 9번)
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 10 Fear
 - 라이팅: Bricks Writing 150 Level 1 Unit 2 My Friend
 - 라이팅: Bricks Writing 150 Level 1 Unit 3 My Weekend
@@ -43,10 +43,12 @@
 ## 틀린 문제
 
 - 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9 Unit Test 9번: 쓴 답 d, 맞는 답 b. 두더지는 해로운 곤충을 먹어서 사람들에게 도움을 줘.
+- 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9 Unit Test 9번: 쓴 답 d, 맞는 답 b. 두더지는 해로운 곤충을 먹어서 사람들에게 도움을 줘.
 - 2026-12-29 Bricks Writing 150 Level 1 Unit 1 11쪽 B Introduction: 쓴 답 my self, 맞는 답 myself. ‘나 자신’이라는 뜻의 myself는 붙여서 쓰는 한 단어예요.
 
 ## 최근 채점 결과
 
+- 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9: 9문제 중 8개 맞음. 푼 문제를 모두 맞혔어!
 - 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9: 10문제 중 9개 맞음. 두더지와 지렁이에 관한 문제를 잘 풀었어!
 - 2026-12-29 Bricks Writing 150 Level 1 Unit 1: 21문제 중 17개 맞음. 그림을 보고 알맞은 표현을 잘 골라 썼어요!
 

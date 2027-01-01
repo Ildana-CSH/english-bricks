@@ -967,7 +967,7 @@
   {
    "book": "Bricks Listening High Beginner 200 Level 2",
    "unit": 9,
-   "text": "안 푼 문제: 63쪽 Unit Test 6번"
+   "text": "안 푼 문제: 63쪽 Unit Test 6번, Unit Test 6번, Unit Test 9번"
   }
  ],
  "log": [
@@ -1024,6 +1024,39 @@
    ],
    "blank": [
     "63쪽 Unit Test 6번"
+   ],
+   "words": [
+    {
+     "w": "insect",
+     "m": "곤충"
+    },
+    {
+     "w": "harmful",
+     "m": "해로운"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "book": "Bricks Listening High Beginner 200 Level 2",
+   "unit": 9,
+   "checked": 9,
+   "right": 8,
+   "note": "푼 문제를 모두 맞혔어!",
+   "wrong": [
+    {
+     "q": "Unit Test 9번",
+     "a": "d",
+     "c": "b",
+     "why": "두더지는 해로운 곤충을 먹어서 사람들에게 도움을 줘."
+    }
+   ],
+   "unclear": [
+    "62쪽 Unit Test 2번"
+   ],
+   "blank": [
+    "Unit Test 6번",
+    "Unit Test 9번"
    ],
    "words": [
     {
