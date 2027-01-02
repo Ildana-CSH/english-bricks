@@ -182,7 +182,7 @@ function ears(){if(!box||!ear.list)return;const e=ear,b=(n,f,on)=>{const x=el("b
  if(e.msg){const m=el("p","photo",e.msg);m.setAttribute("role","status");top.push(m)}
  if(e.on)top.push(el("div","play",line,b(tune.paused?"재생":"멈춤",()=>hear(e.on)),b("5초 뒤로",()=>{tune.currentTime=Math.max(0,tune.currentTime-5)}),b("천천히",()=>{slow=!slow;tune.defaultPlaybackRate=tune.playbackRate=slow?.8:1;ears()},slow)));
  box.replaceChildren(out[0],...top,...out.slice(1))}
-function listen(v,u){if(v.subject!=="리스닝")return null;box??=el("div","ears");if(ear.id!==v.book+u){shut();if(token)tracks(v.book,u);else ear={id:v.book+u,k:v.book,u,list:[]}}ears();return box}
+function listen(v,u){if(!/^리(스닝|딩)/.test(v.subject))return null;box??=el("div","ears");if(ear.id!==v.book+u){shut();if(token)tracks(v.book,u);else ear={id:v.book+u,k:v.book,u,list:[]}}ears();return box}
 // 답안지: 그림은 비공개 숙제함의 answers 가지에서 받는다. 누르면 커진다.
 let paper="";
 async function answers(k,u){if(!token){openKey(()=>{shut();if(here)unit();answers(k,u)});return}
