@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "goal": 6,
  "books": [
   {
@@ -187,7 +187,11 @@
     "8": "2026-12-31",
     "9": "2026-12-31"
    },
-   "hw": []
+   "hw": [
+    10,
+    11,
+    12
+   ]
   },
   {
    "book": "Bricks Reading 120 Nonfiction Level 2",
@@ -328,7 +332,10 @@
     "8": "2026-12-31",
     "9": "2026-12-31"
    },
-   "hw": []
+   "hw": [
+    10,
+    11
+   ]
   },
   {
    "book": "Bricks Reading 170 Nonfiction Level 1",
@@ -681,7 +688,10 @@
     "9": "2027-01-01",
     "10": "2027-01-01"
    },
-   "hw": []
+   "hw": [
+    11,
+    12
+   ]
   },
   {
    "book": "Bricks Listening High Beginner 200 Level 3",
@@ -789,7 +799,10 @@
     "2": "2027-01-01",
     "3": "2027-01-01"
    },
-   "hw": []
+   "hw": [
+    4,
+    5
+   ]
   },
   {
    "book": "Bricks Writing 150 Level 2",
@@ -912,7 +925,9 @@
    "done": {
     "1": "2026-12-31"
    },
-   "hw": []
+   "hw": [
+    2
+   ]
   },
   {
    "book": "New Bricks Reading 250 Level 1",
@@ -1203,7 +1218,113 @@
    ]
   }
  ],
- "todo": [],
+ "todo": [
+  {
+   "id": "29-1",
+   "date": "2027-01-02",
+   "book": "New Bricks Reading 150 Level 3",
+   "unit": 10,
+   "what": "본책과 워크북 유닛 10 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "29-2",
+   "date": "2027-01-02",
+   "book": "New Bricks Reading 150 Level 3",
+   "unit": 11,
+   "what": "본책과 워크북 유닛 11 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "29-3",
+   "date": "2027-01-02",
+   "book": "Bricks Reading 120 Nonfiction Level 1",
+   "unit": 10,
+   "what": "워크북 유닛 10 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "29-4",
+   "date": "2027-01-02",
+   "book": "Bricks Reading 120 Nonfiction Level 1",
+   "unit": 11,
+   "what": "워크북 유닛 11 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "29-5",
+   "date": "2027-01-02",
+   "book": "Bricks Reading 120 Nonfiction Level 1",
+   "unit": 12,
+   "what": "워크북 유닛 12 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "29-6",
+   "date": "2027-01-02",
+   "book": "Bricks Writing 150 Level 1",
+   "unit": 4,
+   "what": "본책 37쪽, 워크북 17~18쪽 풀기",
+   "pages": [
+    "본책 37",
+    "워크북 17",
+    "워크북 18"
+   ],
+   "other": ""
+  },
+  {
+   "id": "29-7",
+   "date": "2027-01-02",
+   "book": "Bricks Writing 150 Level 1",
+   "unit": 5,
+   "what": "본책 47쪽, 워크북 21~22쪽 풀기",
+   "pages": [
+    "본책 47",
+    "워크북 21",
+    "워크북 22"
+   ],
+   "other": ""
+  },
+  {
+   "id": "29-8",
+   "date": "2027-01-02",
+   "book": "Bricks Listening High Beginner 200 Level 2",
+   "unit": 11,
+   "what": "유닛 11 끝까지 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "29-9",
+   "date": "2027-01-02",
+   "book": "Bricks Listening High Beginner 200 Level 2",
+   "unit": 12,
+   "what": "유닛 12 끝까지 풀기",
+   "pages": [],
+   "other": ""
+  },
+  {
+   "id": "29-10",
+   "date": "2027-01-02",
+   "book": "Grammar Space Beginner 1",
+   "unit": 2,
+   "what": "본책 10~13쪽, 워크북 5~6쪽 풀기",
+   "pages": [
+    "본책 10",
+    "본책 11",
+    "본책 12",
+    "본책 13",
+    "워크북 5",
+    "워크북 6"
+   ],
+   "other": ""
+  }
+ ],
  "log": [
   {
    "date": "2026-12-29",

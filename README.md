@@ -2,15 +2,33 @@
 
 [벽돌집 보기](https://ildana-csh.github.io/english-bricks/)
 
-마지막 수정: 2027-01-01
+마지막 수정: 2027-01-02
 
 ## 지금 숙제
 
-- 없음
+- 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 10 Let’s Make Banana Bread!
+- 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 11 Let’s Play Lacrosse!
+- 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 12 Ready for Snowboarding!
+- 리딩: New Bricks Reading 150 Level 3 Unit 10 Fun Chocolate Art
+- 리딩: New Bricks Reading 150 Level 3 Unit 11 Flying with Amelia Earhart
+- 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 11 Water
+- 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 12 Games
+- 라이팅: Bricks Writing 150 Level 1 Unit 4 Ocean Animals
+- 라이팅: Bricks Writing 150 Level 1 Unit 5 Seasons
+- 문법: Grammar Space Beginner 1 Unit 2 This is a dress.
 
 ## 선생님이 내준 할 일
 
-- 없음
+- 2027-01-02 New Bricks Reading 150 Level 3 Unit 10: 본책과 워크북 유닛 10 풀기
+- 2027-01-02 New Bricks Reading 150 Level 3 Unit 11: 본책과 워크북 유닛 11 풀기
+- 2027-01-02 Bricks Reading 120 Nonfiction Level 1 Unit 10: 워크북 유닛 10 풀기
+- 2027-01-02 Bricks Reading 120 Nonfiction Level 1 Unit 11: 워크북 유닛 11 풀기
+- 2027-01-02 Bricks Reading 120 Nonfiction Level 1 Unit 12: 워크북 유닛 12 풀기
+- 2027-01-02 Bricks Writing 150 Level 1 Unit 4: 본책 37쪽, 워크북 17~18쪽 풀기
+- 2027-01-02 Bricks Writing 150 Level 1 Unit 5: 본책 47쪽, 워크북 21~22쪽 풀기
+- 2027-01-02 Bricks Listening High Beginner 200 Level 2 Unit 11: 유닛 11 끝까지 풀기
+- 2027-01-02 Bricks Listening High Beginner 200 Level 2 Unit 12: 유닛 12 끝까지 풀기
+- 2027-01-02 Grammar Space Beginner 1 Unit 2: 본책 10~13쪽, 워크북 5~6쪽 풀기
 
 ## 이번 주에 한 유닛
 
