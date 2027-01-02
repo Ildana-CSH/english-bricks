@@ -9,7 +9,6 @@
 - 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 10 Let’s Make Banana Bread!
 - 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 11 Let’s Play Lacrosse!
 - 리딩 논픽션: Bricks Reading 120 Nonfiction Level 1 Unit 12 Ready for Snowboarding!
-- 리딩: New Bricks Reading 150 Level 3 Unit 10 Fun Chocolate Art
 - 리딩: New Bricks Reading 150 Level 3 Unit 11 Flying with Amelia Earhart
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 11 Water
 - 리스닝: Bricks Listening High Beginner 200 Level 2 Unit 12 Games
@@ -19,7 +18,6 @@
 
 ## 선생님이 내준 할 일
 
-- 2027-01-02 New Bricks Reading 150 Level 3 Unit 10: 본책과 워크북 유닛 10 풀기
 - 2027-01-02 New Bricks Reading 150 Level 3 Unit 11: 본책과 워크북 유닛 11 풀기
 - 2027-01-02 Bricks Reading 120 Nonfiction Level 1 Unit 10: 워크북 유닛 10 풀기
 - 2027-01-02 Bricks Reading 120 Nonfiction Level 1 Unit 11: 워크북 유닛 11 풀기
@@ -49,6 +47,7 @@
 - 2027-01-01 Bricks Listening High Beginner 200 Level 2 Unit 9
 - 2027-01-01 Bricks Writing 150 Level 1 Unit 2
 - 2027-01-01 Bricks Writing 150 Level 1 Unit 3
+- 2027-01-02 New Bricks Reading 150 Level 3 Unit 10
 
 ## 다시 볼 단어
 
